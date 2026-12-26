@@ -96,6 +96,34 @@ body{background:radial-gradient(1100px 600px at 12% -5%,rgba(242,165,65,.20),tra
 
 header,section,.hero,footer{position:relative;z-index:1}
 .card,.vcard{background:rgba(23,26,32,.92)}
+
+/* Mobile optimization */
+@media(max-width:768px){
+ body{font-size:16px}
+ header{padding:16px 20px}
+ nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+ nav a{font-size:13px;flex:0 0 auto}
+ .logo{font-size:18px}
+ .hero{padding:64px 20px 36px}
+ .hero h1{font-size:40px;line-height:1.1}
+ .hero p{font-size:16px;line-height:1.6}
+ section{padding:44px 20px}
+ section h2{font-size:26px;margin-bottom:22px}
+ .grid{grid-template-columns:1fr;gap:20px}
+ .card img{aspect-ratio:auto;max-height:none}
+ .vgrid{grid-template-columns:1fr;gap:20px}
+ .vcard video{width:100%;height:auto;max-height:70vh}
+ .meta h3{font-size:17px}.meta p{font-size:14px}
+ .about{grid-template-columns:1fr;gap:24px}
+ footer{padding:36px 20px;font-size:14px}
+ .lightbox img{max-width:96vw;max-height:88vh}
+ .cursor-glow{display:none}
+}
+@media(max-width:420px){
+ .hero h1{font-size:34px}
+ header{padding:14px 16px}
+ section{padding:38px 16px}
+}
 </style>
 </head>
 <body>
