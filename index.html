@@ -73,11 +73,21 @@ h2:before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:5px;borde
 .card:hover img{transform:scale(1.04)}
 .btn{transition:transform .2s ease,box-shadow .2s ease}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(242,165,65,.35)}
+
+body{background:radial-gradient(1100px 600px at 12% -5%,rgba(242,165,65,.20),transparent 60%),radial-gradient(1000px 620px at 95% 0%,rgba(127,176,105,.15),transparent 60%),var(--bg);background-attachment:fixed;background-size:cover}
+.hero{background:none;position:relative;overflow:visible}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:-1;transition:transform .35s ease-out}
+.hero:before{width:420px;height:420px;background:rgba(242,165,65,.28);top:-120px;left:-80px;transform:translate(var(--px,0),var(--py,0))}
+.hero:after{width:380px;height:380px;background:rgba(127,176,105,.22);top:-60px;right:-60px;transform:translate(calc(var(--px,0) * -1),calc(var(--py,0) * -1))}
+.hero h1,.hero p,.hero .eyebrow{transition:transform .35s ease-out}
+.hero h1{transform:translate(calc(var(--px,0) * .35),calc(var(--py,0) * .35))}
+.hero p{transform:translate(calc(var(--px,0) * .2),calc(var(--py,0) * .2))}
+@media(max-width:760px){.hero:before{width:260px;height:260px}.hero:after{width:230px;height:230px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-<div class="logo">TEJ KUMAR <span>DESIGN</span></div>
+<div class="logo">TEJ KUMAR</div>
 <nav><a href="#cafe">Cafe</a><a href="#food">Food</a><a href="#packaging">Packaging</a><a href="#automobile">Automobile</a><a href="#logo">Logo</a><a href="#ui">UI Design</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></header>
 
@@ -85,22 +95,6 @@ h2:before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:5px;borde
 <div class="eyebrow">Graphic Designer - Content Editor - Motion</div>
 <h1>Designs that make brands <span class="hl">impossible to scroll past.</span></h1>
 <p>I am Tej Kumar, a graphic designer and content editor with 4+ years of freelance experience. I create social media creatives, packaging, brand collateral, logo animations and short-form video for cafes, food brands, automobile businesses and startups - working inside each client's brand system while keeping every creative fresh.</p>
-<div class="stats"><div><strong>4+</strong><span>Years experience</span></div><div><strong>60+</strong><span>Works in this portfolio</span></div><div><strong>11</strong><span>Design categories</span></div><div><strong>20</strong><span>Videos and animations</span></div></div>
-<div class="chips">
-<span class="chip">Social Media Creatives</span><span class="chip">Packaging</span><span class="chip">Brand Design</span><span class="chip">Logo Animation</span><span class="chip">Reels and Motion</span><span class="chip">UI Design</span>
-</div>
-<div class="cta">
-<a class="btn" href="#cafe">View my work</a>
-<a class="btn ghost" href="mailto:tejkurapati68@gmail.com">Hire me</a>
-</div>
-<div class="hero-strip">
-<img src="assets/tapioca-milkshake.jpg" alt="Tapioca milkshake poster">
-<img src="assets/pragathi-cow-ghee-pack.jpg" alt="Pragathi cow ghee packaging">
-<img src="assets/ev-magnetic-blue.jpg" alt="Electric vehicle poster">
-<img src="assets/hype-pizza.jpg" alt="Hype Cafe pizza poster">
-<img src="assets/vizzve-biryani.jpg" alt="Vizzve biryani poster">
-<img src="assets/lemon-tea.jpg" alt="Lemon tea poster">
-</div>
 </div>
 
 <section id="cafe"><div class="wrap"><h2>Cafe</h2><p class="sub">Posters and reels for Chai Amruth and Hype Cafe and Bistro - product launches, splash creatives, seasonal posters and animated reels, all inside each brand theme.</p><div class="grid"><div class="card"><img src="assets/tapioca-milkshake.jpg" alt="Tapioca Milkshake Launch"><div class="meta"><span class="tag">Product Launch</span><h3>Tapioca Milkshake Launch</h3><p>Bold product-first poster for a new menu launch.</p></div></div><div class="card"><img src="assets/lemon-tea.jpg" alt="Lemon Tea - Splash Creative"><div class="meta"><span class="tag">Social Creative</span><h3>Lemon Tea - Splash Creative</h3><p>Bright, scroll-stopping product splash composition.</p></div></div><div class="card"><img src="assets/hype-pizza.jpg" alt="Hype Cafe and Bistro - Pizza"><div class="meta"><span class="tag">Cafe Promotion</span><h3>Hype Cafe and Bistro - Pizza</h3><p>Playful typography worked into the product itself.</p></div></div><div class="card"><img src="assets/chocolate-lassi.jpg" alt="Chocolate Lassi"><div class="meta"><span class="tag">Product Creative</span><h3>Chocolate Lassi</h3><p>Rich, indulgent composition with layered splash elements.</p></div></div><div class="card"><img src="assets/strawberry-melt.jpg" alt="You Make Me Melt"><div class="meta"><span class="tag">Product Creative</span><h3>You Make Me Melt</h3><p>Soft product creative with motion-blur accents.</p></div></div><div class="card"><img src="assets/orange-mojito.jpg" alt="Orange Mojito"><div class="meta"><span class="tag">Beverage Creative</span><h3>Orange Mojito</h3><p>Golden-hour beverage scene with hand-lettered headline.</p></div></div><div class="card"><img src="assets/elaichi-tea.jpg" alt="Elaichi Tea"><div class="meta"><span class="tag">Social Creative</span><h3>Elaichi Tea</h3><p>Calm, scenic creative connecting the product to its origin.</p></div></div><div class="card"><img src="assets/vanilla-tea.jpg" alt="Vanilla Tea"><div class="meta"><span class="tag">Social Creative</span><h3>Vanilla Tea</h3><p>Bright landscape creative for the tea range.</p></div></div><div class="card"><img src="assets/chai-rainy-day.jpg" alt="Rainy Day Tea"><div class="meta"><span class="tag">Illustration Poster</span><h3>Rainy Day Tea</h3><p>Illustrated monsoon moment for the brand.</p></div></div><div class="card"><img src="assets/chai-friendship-day.jpg" alt="Friendship Day"><div class="meta"><span class="tag">Seasonal Poster</span><h3>Friendship Day</h3><p>Illustrated group scene for a seasonal campaign.</p></div></div><div class="vcard"><video src="assets/rain-tea-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Chai Amruth - Rainy Day Reel</h3><p>Animated illustration reel built around a monsoon tea moment.</p></div></div><div class="vcard"><video src="assets/hype-tea-time-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Hype Cafe - Tea Time Reel</h3><p>Concept reel contrasting day and evening tea moods.</p></div></div><div class="vcard"><video src="assets/chai-pov-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Chai Amruth - POV Evening Reel</h3><p>Evening tea point-of-view reel.</p></div></div></div></div></section>
@@ -142,5 +136,14 @@ h2:before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:5px;borde
 </div></section>
 
 <footer><div class="wrap">Tej Kumar - Graphic Designer and Content Editor - Chittoor, India - Working remotely</div></footer>
+<script>
+(function(){var hero=document.querySelector('.hero');if(!hero)return;
+window.addEventListener('mousemove',function(e){
+var x=(e.clientX/window.innerWidth-.5)*36;
+var y=(e.clientY/window.innerHeight-.5)*36;
+hero.style.setProperty('--px',x+'px');
+hero.style.setProperty('--py',y+'px');
+});})();
+</script>
 </body>
 </html>
