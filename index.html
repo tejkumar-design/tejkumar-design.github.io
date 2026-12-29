@@ -458,6 +458,27 @@ img,video{max-width:100%}
 @media(hover:none){
  .card:hover,.vcard:hover,.panel:hover,.mini button:hover,.btn:hover{transform:none}
 }
+
+/* ===== v10: mobile edge padding =====
+   Root cause: hero/nav share element with .wrap (class="wrap hero",
+   class="wrap nav") and their padding shorthand (42px 0 / 12px 0)
+   overrode .wrap side padding, so text/buttons touched screen edge.
+   Fix: explicit 20px side padding on mobile for every wrap/section. */
+.wrap.hero{padding-left:24px;padding-right:24px}
+.wrap.nav{padding-left:24px;padding-right:24px}
+@media(min-width:721px) and (max-width:1020px){
+ .wrap.hero,.wrap.nav{padding-left:20px;padding-right:20px}
+}
+@media(max-width:720px){
+ .wrap{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+ .wrap.hero{padding:42px max(20px,env(safe-area-inset-right)) 22px max(20px,env(safe-area-inset-left))}
+ .wrap.nav{padding:12px max(20px,env(safe-area-inset-right)) 8px max(20px,env(safe-area-inset-left))}
+ header.scrolled .wrap.nav{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+ .featured .wrap,section.work-section .wrap,section.about .wrap,.contact .wrap,footer .wrap{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+ footer{padding-left:0;padding-right:0}
+ .hero p,.cta,.eyebrow{max-width:100%}
+ .lightbox{padding:20px}
+}
 </style></head><body>
 <a class="skip" href="#featured">Skip to featured work</a><div class="cursor-glow" aria-hidden="true"></div>
 <header><div class="wrap nav"><div class="logo">TEJ <b>KUMAR</b></div>
