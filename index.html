@@ -130,16 +130,7 @@ header.scrolled .nav{padding-top:10px;padding-bottom:10px}
 .nav nav a::after{content:"";position:absolute;left:0;right:100%;bottom:4px;height:2px;border-radius:2px;background:var(--gold);transition:right .35s var(--ease)}
 .nav nav a:hover::after,.nav nav a.active::after{right:0}
 .nav nav a.active{color:var(--gold2)}
-/* Hero depth */
-.hero{position:relative;padding-top:104px}
-.hero-ghost{position:absolute;top:6px;right:-14px;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(4.2rem,13vw,11rem);line-height:.9;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(232,179,75,.14);text-transform:uppercase;pointer-events:none;white-space:nowrap;z-index:-1;will-change:transform}
-.hero h1{font-size:clamp(3rem,8.4vw,6.6rem);will-change:transform}
-.hero p,.hero .cta,.hero .eyebrow{will-change:transform}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:46px 0 6px}
-.stat{border:1px solid var(--line2);border-radius:20px;padding:22px 20px;background:linear-gradient(to bottom,rgba(255,255,255,.045),rgba(255,255,255,.012));transition:transform .4s var(--ease),border-color .4s ease}
-.stat:hover{transform:translateY(-4px);border-color:var(--line)}
-.stat b{font-family:Archivo,sans-serif;font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:900;color:var(--gold);display:block;line-height:1}
-.stat span{color:var(--muted);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;display:block;margin-top:8px}
+/* Hero: previous clean version (no ghost, no stats, no layer parallax) */
 .marquee{mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent)}
 /* Featured depth */
 .feat-shell{position:relative;background:radial-gradient(720px 420px at 18% 0%,rgba(232,179,75,.13),transparent 62%),linear-gradient(to bottom,rgba(255,255,255,.04),rgba(0,0,0,.28));transition:box-shadow .5s ease}
@@ -196,17 +187,11 @@ section.work-section .wrap,section.about .wrap{position:relative;z-index:1}
 /* Tablet */
 @media(min-width:721px) and (max-width:1020px){
  .grid{grid-template-columns:repeat(2,1fr)}
- .stats{grid-template-columns:repeat(2,1fr)}
- .hero{padding-top:76px}
  section.work-section,section.about{padding-top:76px}
  .ghost{font-size:5.2rem}
 }
 /* Mobile */
 @media(max-width:720px){
- .hero{padding-top:64px}
- .hero-ghost{font-size:4.6rem;top:2px}
- .stats{grid-template-columns:repeat(2,1fr);gap:12px;margin-top:36px}
- .stat{padding:17px 16px;border-radius:17px}
  section.work-section,section.about{padding-top:64px}
  .ghost{font-size:3.1rem;top:22px}
  .sec-head{margin-bottom:28px;padding-bottom:22px}
@@ -221,7 +206,7 @@ section.work-section .wrap,section.about .wrap{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){
  .js .rv{opacity:1;transform:none}
  .card img,.feat-media img,.feat-media video{transform:none}
- .orb,.hero-ghost,.ghost{display:none}
+ .orb,.ghost{display:none}
 }
 
 
@@ -276,11 +261,6 @@ section.work-section .wrap,section.about .wrap{position:relative;z-index:1}
 <p>I am Tej Kumar, a graphic designer and content editor with 4+ years of experience across UI design, social media creatives, packaging, logo animation and short-form motion - built inside each client's brand system, made to stop the scroll.</p>
 <div class="cta"><a class="btn" href="#featured">View featured work</a><a class="btn ghost" href="#contact">Start a project</a></div>
 <div class="marquee" aria-hidden="true"><div><span>UI Design <b>*</b></span><span>Packaging <b>*</b></span><span>Social Media <b>*</b></span><span>Logo Animation <b>*</b></span><span>Motion Design <b>*</b></span><span>Brand Creatives <b>*</b></span><span>UI Design <b>*</b></span><span>Packaging <b>*</b></span><span>Social Media <b>*</b></span><span>Logo Animation <b>*</b></span><span>Motion Design <b>*</b></span><span>Brand Creatives <b>*</b></span></div></div>
-<div class="stats" aria-label="Portfolio highlights">
-<div class="stat"><b data-count="4" data-suffix="+">4+</b><span>Years experience</span></div>
-<div class="stat"><b data-count="68">68</b><span>Projects shown</span></div>
-<div class="stat"><b data-count="12">12</b><span>Work categories</span></div>
-<div class="stat"><b data-count="23">23</b><span>Motion pieces</span></div>
 </div>
 </div>
 
@@ -418,7 +398,6 @@ var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
 var prog=document.createElement('div');prog.className='scroll-progress';prog.setAttribute('aria-hidden','true');document.body.appendChild(prog);
 ['orb orb-a','orb orb-b','orb orb-c'].forEach(function(c){var o=document.createElement('div');o.className=c;o.setAttribute('aria-hidden','true');document.body.appendChild(o);});
 var hero=document.querySelector('.hero');
-if(hero){var hg=document.createElement('div');hg.className='hero-ghost';hg.textContent='Tej Kumar';hg.setAttribute('aria-hidden','true');hero.appendChild(hg);}
 document.querySelectorAll('section.work-section,section.about').forEach(function(sec){
  var h=sec.querySelector('.sec-head h2');if(!h)return;
  var g=document.createElement('div');g.className='ghost';g.textContent=h.textContent.trim();g.setAttribute('aria-hidden','true');sec.appendChild(g);
@@ -476,12 +455,6 @@ if('IntersectionObserver' in window){
 
 /* Parallax engine: smoothed scroll (lerp) = buttery feel, no scroll-jacking */
 var orbs=document.querySelectorAll('.orb');
-var heroGhost=document.querySelector('.hero-ghost');
-var heroLayers=[];
-if(hero){
- [[hero.querySelector('.eyebrow'),-.06],[hero.querySelector('h1'),-.14],[hero.querySelector('p'),-.20],[hero.querySelector('.cta'),-.26],[hero.querySelector('.marquee'),-.08]]
- .forEach(function(pair){if(pair[0])heroLayers.push({el:pair[0],speed:pair[1]});});
-}
 var ghosts=Array.prototype.slice.call(document.querySelectorAll('.ghost'));
 var secNums=Array.prototype.slice.call(document.querySelectorAll('.sec-num'));
 var visibleImgs=new Set();
@@ -507,11 +480,6 @@ function frame(){
   if(orbs[0])orbs[0].style.transform='translate3d(0,'+(-smoothY*.10*mult)+'px,0)';
   if(orbs[1])orbs[1].style.transform='translate3d(0,'+(-smoothY*.055*mult)+'px,0)';
   if(orbs[2])orbs[2].style.transform='translate3d(0,'+(-smoothY*.16*mult)+'px,0)';
-  /* hero layers separate as you scroll away */
-  if(smoothY<vh*1.25){
-   heroLayers.forEach(function(l){l.el.style.transform='translate3d(0,'+(smoothY*l.speed*mult)+'px,0)';});
-   if(heroGhost)heroGhost.style.transform='translate3d('+(-smoothY*.22*mult)+'px,'+(smoothY*.10*mult)+'px,0)';
-  }
   /* ghost section words slide sideways, numbers float */
   ghosts.forEach(function(g){
    var r=g.parentElement.getBoundingClientRect();
