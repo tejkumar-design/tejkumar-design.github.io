@@ -1,206 +1,513 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tej Kumar - Graphic Designer and Content Editor</title>
-<meta name="description" content="Portfolio of Tej Kumar, graphic designer and content editor with 4+ years of freelance experience in social media creatives, packaging, brand design, motion graphics and basic video editing.">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tej Kumar - Graphic Designer, UI and Motion</title>
+<meta name="description" content="Portfolio of Tej Kumar - graphic designer and content editor with 4+ years experience in UI design, social media creatives, packaging, logo animation and motion.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23070708%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Arial%27 font-size=%2734%27 font-weight=%27900%27 fill=%27%23e8b34b%27 text-anchor=%27middle%27%3ET%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#070708"><meta property="og:type" content="website"><meta property="og:title" content="Tej Kumar - Graphic Designer, UI and Motion"><meta property="og:description" content="UI design, packaging, social media creatives, logo animation and motion - 4+ years."><meta property="og:image" content="assets/pragathi-app-ui.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0e0f12;--panel:#171a20;--text:#f4f1ea;--muted:#b8b3a8;--accent:#f2a541;--accent2:#7fb069;--line:#2a2e37}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;line-height:1.6}
-a{color:var(--accent);text-decoration:none}
-.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;background:rgba(14,15,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
-.logo{font-weight:800;letter-spacing:.5px;font-size:1.1rem}
-.logo span{color:var(--accent)}
-.nav nav a{color:var(--muted);margin-left:22px;font-size:.95rem}
-.nav nav a:hover{color:var(--text)}
-.hero{padding:84px 0 56px}
-.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
-h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.08;margin:14px 0 18px}
-h1 .hl{color:var(--accent)}
+:root{--bg:#070708;--panel:#101013;--panel2:#15151a;--text:#f7f3ea;--muted:#a9a49a;--gold:#e8b34b;--gold2:#f5d07a;--line:rgba(232,179,75,.22);--line2:rgba(255,255,255,.08);--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,'Segoe UI',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(900px 520px at 12% -8%,rgba(232,179,75,.16),transparent 62%),radial-gradient(820px 520px at 96% 4%,rgba(232,179,75,.08),transparent 60%),radial-gradient(700px 500px at 50% 110%,rgba(120,90,30,.10),transparent 65%)}
+a{color:var(--gold);text-decoration:none}.wrap{max-width:1220px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+header{position:sticky;top:0;z-index:50;background:rgba(7,7,8,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line2)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0}
+.logo{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:.14em;font-size:1.05rem;white-space:nowrap}.logo b{color:var(--gold)}
+.nav nav{display:flex;gap:20px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}.nav nav::-webkit-scrollbar{display:none}
+.nav nav a{color:var(--muted);font-size:.9rem;font-weight:600}.nav nav a:hover{color:var(--gold2)}
+.hero{padding:86px 0 40px;text-align:left}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.74rem;border:1px solid var(--line);padding:8px 16px;border-radius:999px;background:rgba(232,179,75,.06)}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-family:Archivo,sans-serif;font-size:clamp(2.7rem,7.2vw,5.6rem);line-height:.98;font-weight:900;letter-spacing:-.02em;text-transform:uppercase;margin:26px 0 22px;max-width:980px}
+h1 .hl{color:transparent;-webkit-text-stroke:1.5px var(--gold)}
+h1 .gold{color:var(--gold)}
 .hero p{color:var(--muted);max-width:680px;font-size:1.12rem}
-.chips{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
-.chip{border:1px solid var(--line);background:var(--panel);padding:7px 14px;border-radius:999px;font-size:.88rem;color:var(--muted)}
-.cta{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
-.btn{background:var(--accent);color:#16130c;font-weight:700;padding:13px 26px;border-radius:10px}
-.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
-section{padding:56px 0}
-h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px}
-.sub{color:var(--muted);margin-bottom:30px;max-width:700px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .25s ease,border-color .25s ease}
-.card:hover{transform:translateY(-4px);border-color:var(--accent)}
-.card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
-.card.wide img{aspect-ratio:16/9}
-.card .meta{padding:16px 18px}
-.card h3{font-size:1.02rem;margin-bottom:4px}
-.card p{color:var(--muted);font-size:.9rem}
-.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--accent2);margin-bottom:6px}
-.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
-.grid .vcard video{aspect-ratio:4/5;object-fit:cover}
-.vcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.vcard video{width:100%;display:block;background:#000}
-.vcard .meta{padding:14px 16px}
-.vcard h3{font-size:1rem}
-.vcard p{color:var(--muted);font-size:.88rem}
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:36px}
-@media(max-width:760px){.about{grid-template-columns:1fr}.nav nav{display:none}}
-.about p{color:var(--muted);margin-bottom:14px}
-.tools{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
-.tools h3{margin-bottom:12px}
-.tools li{color:var(--muted);margin-left:18px;margin-bottom:6px}
-.contact{text-align:center;padding:70px 0}
-.contact p{color:var(--muted);margin-bottom:26px}
-footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.88rem;text-align:center}
-
-.hero{background:radial-gradient(900px 480px at 15% -10%,rgba(242,165,65,.22),transparent 60%),radial-gradient(800px 460px at 90% 0%,rgba(127,176,105,.16),transparent 60%)}
-.stats{display:flex;gap:38px;flex-wrap:wrap;margin-top:34px}
-.stats div{display:flex;flex-direction:column}
-.stats strong{font-size:2rem;color:var(--accent);line-height:1}
-.stats span{color:var(--muted);font-size:.85rem;margin-top:5px}
-.hero-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:44px}
-.hero-strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:1px solid var(--line);transition:transform .3s ease}
-.hero-strip img:hover{transform:translateY(-6px) scale(1.02)}
-@media(max-width:760px){.hero-strip{grid-template-columns:repeat(3,1fr)}}
-section{border-top:1px solid var(--line)}
-h2{position:relative;padding-left:18px}
-h2:before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:5px;border-radius:3px;background:linear-gradient(var(--accent),var(--accent2))}
-.card,.vcard{box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.card img{transition:transform .4s ease}
-.card:hover img{transform:scale(1.04)}
-.btn{transition:transform .2s ease,box-shadow .2s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(242,165,65,.35)}
-
-body{background:radial-gradient(1100px 600px at 12% -5%,rgba(242,165,65,.20),transparent 60%),radial-gradient(1000px 620px at 95% 0%,rgba(127,176,105,.15),transparent 60%),var(--bg);background-attachment:fixed;background-size:cover}
-.hero{background:none;position:relative;overflow:visible}
-.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:-1;transition:transform .35s ease-out}
-.hero:before{width:420px;height:420px;background:rgba(242,165,65,.28);top:-120px;left:-80px;transform:translate(var(--px,0),var(--py,0))}
-.hero:after{width:380px;height:380px;background:rgba(127,176,105,.22);top:-60px;right:-60px;transform:translate(calc(var(--px,0) * -1),calc(var(--py,0) * -1))}
-.hero h1,.hero p,.hero .eyebrow{transition:transform .35s ease-out}
-.hero h1{transform:translate(calc(var(--px,0) * .35),calc(var(--py,0) * .35))}
-.hero p{transform:translate(calc(var(--px,0) * .2),calc(var(--py,0) * .2))}
-@media(max-width:760px){.hero:before{width:260px;height:260px}.hero:after{width:230px;height:230px}}
-
-.card img{cursor:zoom-in}
-.lightbox{position:fixed;inset:0;background:rgba(5,6,8,.94);display:none;align-items:center;justify-content:center;z-index:100;padding:24px}
-.lightbox.open{display:flex}
-.lightbox img{max-width:96vw;max-height:92vh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
-.lightbox .close{position:absolute;top:18px;right:24px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;width:44px;height:44px;font-size:20px;cursor:pointer}
-.pdf-link{display:inline-block;margin-top:10px;font-weight:700}
-
-.cursor-glow{position:fixed;z-index:0;width:520px;height:520px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(242,165,65,.20) 0%,rgba(242,165,65,.10) 35%,rgba(127,176,105,.06) 55%,transparent 70%);transform:translate(-50%,-50%);left:50%;top:30%;}
+.cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171205;font-weight:800;padding:15px 30px;border-radius:999px;transition:.25s;display:inline-block}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(232,179,75,.32)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line2)}
+.marquee{margin:58px 0 8px;border-block:1px solid var(--line2);padding:14px 0;overflow:hidden;white-space:nowrap;color:var(--muted);font-family:Archivo,sans-serif;font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.82rem}
+.marquee div{display:inline-block;animation:scroll 30s linear infinite}.marquee span{margin:0 22px}.marquee b{color:var(--gold)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* Featured carousel */
+.featured{padding:54px 0 26px}
+.feat-shell{border:1px solid var(--line);border-radius:32px;background:linear-gradient(160deg,rgba(232,179,75,.07),rgba(255,255,255,.015) 45%,rgba(0,0,0,.25));padding:34px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.feat-grid{display:grid;grid-template-columns:340px 1fr 300px;gap:38px;align-items:center;min-height:470px}
+.feat-media{position:relative;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:#000;aspect-ratio:4/5;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.feat-media img,.feat-media video{width:100%;height:100%;object-fit:cover;display:block}
+.feat-badge{position:absolute;top:16px;left:16px;background:rgba(0,0,0,.72);border:1px solid var(--line);color:var(--gold2);font-size:.68rem;font-weight:800;letter-spacing:.18em;padding:7px 13px;border-radius:999px;z-index:2}
+.feat-next{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#111;font-size:18px;cursor:pointer;z-index:2}
+.feat-copy .pill{display:inline-block;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:.7rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;margin-bottom:20px}
+.feat-kicker{color:var(--muted);letter-spacing:.22em;font-size:.72rem;font-weight:700;text-transform:uppercase}
+.feat-copy h2{font-family:Archivo,sans-serif;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.02;font-weight:900;text-transform:uppercase;margin:12px 0 16px}
+.feat-copy p{color:var(--muted);max-width:480px}
+.tags{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0 30px}.tags span{border:1px solid var(--line2);border-radius:999px;padding:7px 14px;font-size:.76rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.feat-side h4{color:var(--muted);letter-spacing:.2em;font-size:.68rem;text-transform:uppercase;display:flex;justify-content:space-between;margin-bottom:16px}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mini button{background:var(--panel);border:1px solid var(--line2);border-radius:18px;overflow:hidden;text-align:left;color:var(--text);cursor:pointer;padding:0;transition:.25s;font:inherit}
+.mini button:hover{border-color:var(--gold);transform:translateY(-3px)}
+.mini img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.mini div{padding:11px 12px}.mini small{color:var(--muted);letter-spacing:.14em;font-size:.62rem;text-transform:uppercase}.mini strong{display:block;font-size:.78rem;line-height:1.35;margin-top:4px;text-transform:uppercase}
+.feat-controls{display:flex;align-items:center;gap:18px;margin-top:30px}
+.arrow{width:50px;height:50px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--text);font-size:18px;cursor:pointer;transition:.25s}
+.arrow.primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#171205;border:0}
+.arrow:hover{transform:translateY(-2px)}
+.counter{color:var(--muted);font-weight:700;letter-spacing:.16em;font-size:.82rem}
+.progress{flex:1;height:3px;background:rgba(255,255,255,.1);border-radius:99px;overflow:hidden}.progress i{display:block;height:100%;background:var(--gold);width:25%;transition:width .5s ease;border-radius:99px}
+.fade{animation:fade .55s ease}@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* Sections */
+section.work-section{padding:64px 0 10px}
+.sec-head{display:flex;align-items:flex-end;gap:22px;margin-bottom:30px;border-bottom:1px solid var(--line2);padding-bottom:22px}
+.sec-num{font-family:Archivo,sans-serif;font-weight:900;font-size:2.6rem;line-height:1;color:transparent;-webkit-text-stroke:1.2px var(--gold)}
+.sec-head h2{font-family:Archivo,sans-serif;font-size:clamp(1.8rem,4vw,2.7rem);font-weight:900;text-transform:uppercase;line-height:1.05}
+.sub{color:var(--muted);max-width:720px;margin-top:8px}
+.sec-count{margin-left:auto;color:var(--gold);border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:.76rem;font-weight:700;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.card,.vcard{background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.card:hover,.vcard:hover{transform:translateY(-6px);border-color:var(--line);box-shadow:0 24px 50px rgba(0,0,0,.5)}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;cursor:zoom-in;transition:transform .5s ease}
+.card:hover img{transform:scale(1.045)}
+.card.wide{grid-column:span 2}.card.wide img{aspect-ratio:16/8.2}
+.vcard video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#000}
+.vcard.wide{grid-column:span 2}.vcard.wide video{aspect-ratio:16/9}
+.meta{padding:17px 19px}.meta h3{font-size:1.02rem;line-height:1.35}.meta p{color:var(--muted);font-size:.9rem;margin-top:5px}
+.tag{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
+.pdf-link{display:inline-block;margin-top:11px;font-weight:700}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.js .reveal.in{opacity:1;transform:none}
+.about{padding:80px 0 20px}.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;margin-top:28px}
+.panel{background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:30px}.panel p{color:var(--muted);margin-bottom:15px}
+.tools li{color:var(--muted);margin:0 0 10px 18px}.tools h3{margin-bottom:16px;font-family:Archivo,sans-serif;text-transform:uppercase}
+.contact{text-align:center;padding:96px 0}
+.contact h2{font-family:Archivo,sans-serif;font-size:clamp(2.2rem,6vw,4.4rem);font-weight:900;text-transform:uppercase;line-height:1.02;max-width:900px;margin:0 auto 20px}
+.contact p{color:var(--muted);margin-bottom:32px}
+footer{border-top:1px solid var(--line2);padding:28px 0;color:var(--muted);font-size:.88rem;text-align:center;position:relative;z-index:1}
+.lightbox{position:fixed;inset:0;background:rgba(3,3,4,.95);display:none;align-items:center;justify-content:center;z-index:100;padding:24px}
+.lightbox.open{display:flex}.lightbox img{max-width:96vw;max-height:92vh;border-radius:14px}
+.lightbox .close{position:absolute;top:18px;right:22px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:#fff;font-size:20px;cursor:pointer}
+.cursor-glow{position:fixed;z-index:0;width:540px;height:540px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(232,179,75,.13),transparent 68%);transform:translate(-50%,-50%);left:50%;top:28%}
 @media(hover:none){.cursor-glow{display:none}}
-
-header,section,.hero,footer{position:relative;z-index:1}
-.card,.vcard{background:rgba(23,26,32,.92)}
-
-/* Mobile optimization */
-@media(max-width:768px){
- body{font-size:16px}
- header{padding:16px 20px}
- nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding-bottom:6px;-webkit-overflow-scrolling:touch}
- nav a{font-size:13px;flex:0 0 auto}
- .logo{font-size:18px}
- .hero{padding:64px 20px 36px}
- .hero h1{font-size:40px;line-height:1.1}
- .hero p{font-size:16px;line-height:1.6}
- section{padding:44px 20px}
- section h2{font-size:26px;margin-bottom:22px}
- .grid{grid-template-columns:1fr;gap:20px}
- .card img{aspect-ratio:auto;max-height:none}
- .vgrid{grid-template-columns:1fr;gap:20px}
- .vcard video{width:100%;height:auto;max-height:70vh}
- .meta h3{font-size:17px}.meta p{font-size:14px}
- .about{grid-template-columns:1fr;gap:24px}
- footer{padding:36px 20px;font-size:14px}
- .lightbox img{max-width:96vw;max-height:88vh}
- .cursor-glow{display:none}
+@media(max-width:1020px){.feat-grid{grid-template-columns:300px 1fr}.feat-side{grid-column:1/-1}.mini{grid-template-columns:repeat(2,220px)}}
+@media(max-width:720px){
+ .wrap{padding:0 18px}.hero{padding:56px 0 26px}h1{font-size:2.65rem}
+ .feat-shell{padding:20px;border-radius:26px}.feat-grid{grid-template-columns:1fr;gap:26px;min-height:0}
+ .feat-media{aspect-ratio:4/4.4}.mini{grid-template-columns:1fr 1fr}
+ .grid{grid-template-columns:1fr}.card.wide,.vcard.wide{grid-column:span 1}.card img{aspect-ratio:auto}
+ .sec-head{flex-wrap:wrap}.sec-count{margin-left:0}.about-grid{grid-template-columns:1fr}
+ section.work-section{padding:48px 0 6px}.contact{padding:70px 0}
 }
-@media(max-width:420px){
- .hero h1{font-size:34px}
- header{padding:14px 16px}
- section{padding:38px 16px}
+/* audit fixes: anchors under sticky header, focus, touch, no-crop media */
+section[id],.hero{scroll-margin-top:86px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#171205;padding:12px 20px;font-weight:800;z-index:200;border-radius:0 0 14px 0}.skip:focus{left:0}
+.nav nav a{padding:10px 2px}
+.feat-media{background:#0b0b0d}.feat-media img,.feat-media video{object-fit:contain}
+.mini img{object-fit:cover}
+.vcard video{aspect-ratio:9/16;object-fit:contain}
+.vcard.land video{aspect-ratio:16/9}
+.vcard.square video{aspect-ratio:1/1}
+.vcard.tall45 video{aspect-ratio:4/5}
+.card img{object-fit:cover}
+.lightbox figure{max-width:96vw;text-align:center}.lightbox figcaption{color:var(--muted);margin-top:12px;font-size:.92rem}
+@media(max-width:720px){.nav{gap:10px}.logo{font-size:.92rem}.nav nav{gap:16px}.feat-controls{flex-wrap:wrap}.progress{min-width:90px}.btn{padding:14px 24px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ===== Premium v2: parallax + whole-page motion (no slant lines, no photo) ===== */
+:root{--ease:cubic-bezier(.16,1,.3,1)}
+html{scroll-padding-top:86px}
+body{background:radial-gradient(1100px 620px at 85% -5%,rgba(232,179,75,.10),transparent 60%),radial-gradient(900px 700px at -10% 38%,rgba(232,179,75,.055),transparent 60%),radial-gradient(1000px 700px at 110% 72%,rgba(232,179,75,.05),transparent 60%),#070708}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:120;background:linear-gradient(to right,var(--gold),var(--gold2));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.orb{position:fixed;border-radius:50%;pointer-events:none;z-index:0;filter:blur(70px);will-change:transform}
+.orb-a{width:520px;height:520px;left:-180px;top:12%;background:radial-gradient(circle,rgba(232,179,75,.20),transparent 68%)}
+.orb-b{width:640px;height:640px;right:-260px;top:46%;background:radial-gradient(circle,rgba(245,208,122,.13),transparent 68%)}
+.orb-c{width:460px;height:460px;left:32%;bottom:-240px;background:radial-gradient(circle,rgba(232,179,75,.12),transparent 68%)}
+header{transition:background .35s ease,box-shadow .35s ease}
+header.scrolled{background:rgba(7,7,8,.94);box-shadow:0 18px 44px rgba(0,0,0,.5)}
+header.scrolled .nav{padding-top:10px;padding-bottom:10px}
+.nav{transition:padding .35s ease}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:100%;bottom:4px;height:2px;border-radius:2px;background:var(--gold);transition:right .35s var(--ease)}
+.nav nav a:hover::after,.nav nav a.active::after{right:0}
+.nav nav a.active{color:var(--gold2)}
+/* Hero: clean, exactly as approved screenshot */
+.hero .cta .btn{position:static;font-size:1rem;text-transform:none;letter-spacing:normal;white-space:normal}
+.marquee{mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent)}
+/* Featured depth */
+.feat-shell{position:relative;background:radial-gradient(720px 420px at 18% 0%,rgba(232,179,75,.13),transparent 62%),linear-gradient(to bottom,rgba(255,255,255,.04),rgba(0,0,0,.28));transition:box-shadow .5s ease}
+.feat-shell:hover{box-shadow:0 40px 100px rgba(0,0,0,.62),0 0 0 1px rgba(232,179,75,.10)}
+.feat-media{will-change:transform}
+.feat-media img,.feat-media video{transform:none}
+.mini button{transition:transform .4s var(--ease),border-color .4s ease,box-shadow .4s ease}
+.mini button:hover{box-shadow:0 18px 40px rgba(0,0,0,.5)}
+/* Sections: premium below hero too */
+section.work-section,section.about{position:relative;overflow-x:clip;padding-top:96px}
+section.work-section::before,section.about::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(760px 460px at 8% 0%,rgba(232,179,75,.07),transparent 62%)}
+section.work-section:nth-of-type(even)::before{background:radial-gradient(760px 460px at 94% 6%,rgba(232,179,75,.07),transparent 62%)}
+section.work-section .wrap,section.about .wrap{position:relative;z-index:1}
+.sec-head{position:relative;padding-bottom:28px;margin-bottom:40px}
+.sec-head::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:linear-gradient(to right,var(--gold),rgba(232,179,75,0));transform-origin:0 50%;transform:scaleX(0);transition:transform 1.2s var(--ease) .15s}
+.sec-head.in::after{transform:scaleX(1)}
+.sec-num{font-size:clamp(2.6rem,5vw,4rem);will-change:transform}
+.sec-head h2{font-size:clamp(2.15rem,5vw,3.6rem);letter-spacing:-.015em}
+.sub{font-size:1.02rem}
+.sec-count{background:rgba(232,179,75,.07)}
+/* Cards */
+.grid{gap:26px}
+.card,.vcard{position:relative;background:linear-gradient(to bottom,#15151a,#0e0e11);border-radius:26px;transition:transform .55s var(--ease),border-color .45s ease,box-shadow .55s ease}
+.card::after,.vcard::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(420px 240px at 50% -8%,rgba(245,208,122,.16),transparent 65%);opacity:0;transition:opacity .5s ease}
+.card:hover,.vcard:hover{transform:translateY(-9px);box-shadow:0 34px 70px rgba(0,0,0,.58),0 0 0 1px rgba(232,179,75,.12)}
+.card:hover::after,.vcard:hover::after{opacity:1}
+.card img{transform:translateY(var(--py,0px)) scale(1.08);transition:transform .8s var(--ease);will-change:transform}
+.card:hover img{transform:translateY(var(--py,0px)) scale(1.12)}
+.meta{padding:20px 22px 22px;position:relative;z-index:1}
+.meta h3{font-family:Archivo,sans-serif;font-weight:800;letter-spacing:.01em}
+.pdf-link{border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .3s ease,border-color .3s ease}
+.pdf-link:hover{color:var(--gold2);border-color:var(--gold)}
+/* Reveal system: children stagger, not whole section */
+.js .reveal{opacity:1;transform:none}
+.js .rv{opacity:0;transform:translateY(38px) scale(.985);transition:opacity .95s var(--ease) var(--d,0ms),transform .95s var(--ease) var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .card.rv.in:hover,.js .vcard.rv.in:hover{transform:translateY(-9px);transition:transform .55s var(--ease),border-color .45s ease,box-shadow .55s ease}
+/* About + contact */
+.panel{background:radial-gradient(520px 300px at 12% 0%,rgba(232,179,75,.09),transparent 62%),linear-gradient(to bottom,#15151a,#0e0e11);border-radius:26px;padding:34px;transition:transform .55s var(--ease),border-color .45s ease,box-shadow .55s ease}
+.panel:hover{transform:translateY(-5px);border-color:var(--line);box-shadow:0 28px 60px rgba(0,0,0,.5)}
+.tools ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.tools li{margin:0;border:1px solid var(--line2);border-radius:999px;padding:9px 16px;background:rgba(255,255,255,.03);transition:border-color .3s ease,color .3s ease,transform .3s var(--ease)}
+.tools li:hover{border-color:var(--gold);color:var(--text);transform:translateY(-2px)}
+.contact{position:relative;overflow-x:clip;padding:130px 0 110px}
+.contact::before{content:"";position:absolute;left:50%;top:44%;width:860px;height:520px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(232,179,75,.16),transparent);pointer-events:none}
+.contact .wrap{position:relative;z-index:1}
+.contact h2{font-size:clamp(2.5rem,6.6vw,5rem)}
+.btn{transition:transform .4s var(--ease),box-shadow .4s ease}
+.btn:hover{transform:translateY(-3px) scale(1.015)}
+.back-top{position:fixed;right:20px;bottom:20px;z-index:90;width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:rgba(16,16,19,.88);backdrop-filter:blur(10px);color:var(--gold2);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(14px);transition:opacity .4s ease,transform .4s var(--ease)}
+.back-top.show{opacity:1;pointer-events:auto;transform:none}
+.back-top:hover{border-color:var(--gold)}
+/* Tablet */
+@media(min-width:721px) and (max-width:1020px){
+ .grid{grid-template-columns:repeat(2,1fr)}
+ section.work-section,section.about{padding-top:76px}
 }
-</style>
-</head>
-<body>
-<div class="cursor-glow"></div>
-<header><div class="wrap nav">
-<div class="logo">TEJ KUMAR</div>
-<nav><a href="#cafe">Cafe</a><a href="#food">Food</a><a href="#packaging">Packaging</a><a href="#automobile">Automobile</a><a href="#logo">Logo</a><a href="#ui">UI Design</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-</div></header>
+/* Mobile */
+@media(max-width:720px){
+ section.work-section,section.about{padding-top:64px}
+ .sec-head{margin-bottom:28px;padding-bottom:22px}
+ .grid{gap:18px}
+ .card,.vcard{border-radius:21px}
+ .card img{transform:none}
+ .orb{filter:blur(52px);opacity:.75}
+ .orb-a{width:320px;height:320px}.orb-b{width:380px;height:380px}.orb-c{width:300px;height:300px}
+ .contact{padding:88px 0 76px}
+ .back-top{right:14px;bottom:14px;width:48px;height:48px}
+}
+@media(prefers-reduced-motion:reduce){
+ .js .rv{opacity:1;transform:none}
+ .card img,.feat-media img,.feat-media video{transform:none}
+ .orb{display:none}
+}
 
-<div class="wrap hero">
-<div class="eyebrow">Graphic Designer - Content Editor - Motion</div>
-<h1>Designs that make brands <span class="hl">impossible to scroll past.</span></h1>
-<p>I am Tej Kumar, a graphic designer and content editor with 4+ years of freelance experience. I create social media creatives, packaging, brand collateral, logo animations and short-form video for cafes, food brands, automobile businesses and startups - working inside each client's brand system while keeping every creative fresh.</p>
+
+/* ===== Layout v3: perfect grid alignment, all sections ===== */
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch;grid-auto-flow:dense}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-narrow{max-width:860px;margin-inline:auto;width:100%}
+.card,.vcard{display:flex;flex-direction:column;height:100%;min-width:0}
+.card img,.vcard video{width:100%;aspect-ratio:4/5;object-fit:contain;background:radial-gradient(600px 420px at 50% 0%,rgba(232,179,75,.07),transparent 65%),#0b0b0d;flex:0 0 auto;transform:none}
+.card:hover img{transform:scale(1.02)}
+.card.wide,.vcard.wide{grid-column:span 2}
+.card.wide img,.vcard.wide video{aspect-ratio:8/5}
+.card.full,.vcard.full{grid-column:1/-1}
+.card.full img,.vcard.full video{aspect-ratio:21/9}
+#mockups .card.full img{aspect-ratio:16/8}
+#opening .card img,#logo .card img{aspect-ratio:1/1}
+#logo .vcard video{aspect-ratio:16/9}
+#logo .vcard.full video{aspect-ratio:16/7}
+.meta{flex:1 1 auto;display:flex;flex-direction:column;min-height:140px}
+.meta .pdf-link{margin-top:auto;padding-top:12px}
+.sec-head{align-items:center}
+.mini button{display:flex;flex-direction:column;height:100%}
+.mini button div{flex:1}
+.stat{height:100%}
+@media(min-width:721px) and (max-width:1020px){
+ /* keep the balanced 3-column / 2-column section grids on tablet: no holes */
+ .grid{gap:18px}
+ .grid-2{gap:18px}
+ .meta{padding:16px 17px 18px;min-height:148px}
+ .meta h3{font-size:.96rem}
+ .meta p{font-size:.86rem}
+}
+@media(max-width:720px){
+ .grid,.grid-2{grid-template-columns:minmax(0,1fr);gap:18px}
+ .card.wide,.vcard.wide,.card.full,.vcard.full{grid-column:span 1}
+ .card img,.vcard video{aspect-ratio:4/5}
+ .card.wide img,.vcard.wide video{aspect-ratio:8/5}
+ .card.full img,.vcard.full video{aspect-ratio:16/10}
+ #opening .card img,#logo .card img{aspect-ratio:1/1}
+ #logo .vcard video,#logo .vcard.full video{aspect-ratio:16/9}
+ .meta{min-height:0}
+ .sec-head{align-items:flex-start}
+}
+</style></head><body>
+<a class="skip" href="#featured">Skip to featured work</a><div class="cursor-glow" aria-hidden="true"></div>
+<header><div class="wrap nav"><div class="logo">TEJ <b>KUMAR</b></div>
+<nav><a href="#featured">Featured</a><a href="#ui">UI Design</a><a href="#cafe">Cafe</a><a href="#food">Food</a><a href="#packaging">Packaging</a><a href="#automobile">Automobile</a><a href="#logo">Logo</a><a href="#flyers">Flyers</a><a href="#promoting">Motion</a><a href="#realestate">Real Estate</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+
+<main id="main"><div class="wrap hero">
+<span class="eyebrow"><i></i> Graphic Designer - UI - Motion</span>
+<h1>Designs brands<br><span class="hl">cannot scroll</span><br><span class="gold">past.</span></h1>
+<p>I am Tej Kumar, a graphic designer and content editor with 4+ years of experience across UI design, social media creatives, packaging, logo animation and short-form motion - built inside each client's brand system, made to stop the scroll.</p>
+<div class="cta"><a class="btn" href="#featured">View featured work</a><a class="btn ghost" href="#contact">Start a project</a></div>
+<div class="marquee" aria-hidden="true"><div><span>UI Design <b>*</b></span><span>Packaging <b>*</b></span><span>Social Media <b>*</b></span><span>Logo Animation <b>*</b></span><span>Motion Design <b>*</b></span><span>Brand Creatives <b>*</b></span><span>UI Design <b>*</b></span><span>Packaging <b>*</b></span><span>Social Media <b>*</b></span><span>Logo Animation <b>*</b></span><span>Motion Design <b>*</b></span><span>Brand Creatives <b>*</b></span></div></div>
+</div>
 </div>
 
-<section id="ui"><div class="wrap"><h2>UI Design</h2><p class="sub">App and web interface design - the Pragathi Ghee shopping app, the OPH property platform and a health records app.</p><div class="grid"><div class="card wide"><img src="assets/pragathi-app-ui.jpg" alt="Pragathi Ghee - Shopping App"><div class="meta"><span class="tag">Mobile App UI</span><h3>Pragathi Ghee - Shopping App</h3><p>Home, product listing, product detail and cart screens from the full app design.</p><a class="pdf-link" href="assets/pragathi-ghee-ui.pdf" target="_blank" rel="noopener">Open full UI design PDF</a></div></div><div class="card wide"><img src="assets/oph-ui.jpg" alt="OPH - Property Platform"><div class="meta"><span class="tag">Web UI</span><h3>OPH - Property Platform</h3><p>Listing and search screens from the web platform design.</p><a class="pdf-link" href="assets/oph-ui.pdf" target="_blank" rel="noopener">Open full UI design PDF</a></div></div><div class="card wide"><img src="assets/health-app-ui.jpg" alt="Health Records App"><div class="meta"><span class="tag">Health App UI</span><h3>Health Records App</h3><p>Clean interface presentation with a calm, trustworthy visual language.</p></div></div></div></div></section>
-<section id="cafe"><div class="wrap"><h2>Cafe</h2><p class="sub">Posters and reels for Chai Amruth and Hype Cafe and Bistro - product launches, splash creatives, seasonal posters and animated reels, all inside each brand theme.</p><div class="grid"><div class="card"><img src="assets/tapioca-milkshake.jpg" alt="Tapioca Milkshake Launch"><div class="meta"><span class="tag">Product Launch</span><h3>Tapioca Milkshake Launch</h3><p>Bold product-first poster for a new menu launch.</p></div></div><div class="card"><img src="assets/lemon-tea.jpg" alt="Lemon Tea - Splash Creative"><div class="meta"><span class="tag">Social Creative</span><h3>Lemon Tea - Splash Creative</h3><p>Bright, scroll-stopping product splash composition.</p></div></div><div class="card"><img src="assets/hype-pizza.jpg" alt="Hype Cafe and Bistro - Pizza"><div class="meta"><span class="tag">Cafe Promotion</span><h3>Hype Cafe and Bistro - Pizza</h3><p>Playful typography worked into the product itself.</p></div></div><div class="card"><img src="assets/chocolate-lassi.jpg" alt="Chocolate Lassi"><div class="meta"><span class="tag">Product Creative</span><h3>Chocolate Lassi</h3><p>Rich, indulgent composition with layered splash elements.</p></div></div><div class="card"><img src="assets/strawberry-melt.jpg" alt="You Make Me Melt"><div class="meta"><span class="tag">Product Creative</span><h3>You Make Me Melt</h3><p>Soft product creative with motion-blur accents.</p></div></div><div class="card"><img src="assets/orange-mojito.jpg" alt="Orange Mojito"><div class="meta"><span class="tag">Beverage Creative</span><h3>Orange Mojito</h3><p>Golden-hour beverage scene with hand-lettered headline.</p></div></div><div class="card"><img src="assets/elaichi-tea.jpg" alt="Elaichi Tea"><div class="meta"><span class="tag">Social Creative</span><h3>Elaichi Tea</h3><p>Calm, scenic creative connecting the product to its origin.</p></div></div><div class="card"><img src="assets/vanilla-tea.jpg" alt="Vanilla Tea"><div class="meta"><span class="tag">Social Creative</span><h3>Vanilla Tea</h3><p>Bright landscape creative for the tea range.</p></div></div><div class="card"><img src="assets/chai-rainy-day.jpg" alt="Rainy Day Tea"><div class="meta"><span class="tag">Illustration Poster</span><h3>Rainy Day Tea</h3><p>Illustrated monsoon moment for the brand.</p></div></div><div class="card"><img src="assets/chai-friendship-day.jpg" alt="Friendship Day"><div class="meta"><span class="tag">Seasonal Poster</span><h3>Friendship Day</h3><p>Illustrated group scene for a seasonal campaign.</p></div></div><div class="vcard"><video src="assets/rain-tea-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Chai Amruth - Rainy Day Reel</h3><p>Animated illustration reel built around a monsoon tea moment.</p></div></div><div class="vcard"><video src="assets/hype-tea-time-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Hype Cafe - Tea Time Reel</h3><p>Concept reel contrasting day and evening tea moods.</p></div></div><div class="vcard"><video src="assets/chai-pov-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Chai Amruth - POV Evening Reel</h3><p>Evening tea point-of-view reel.</p></div></div></div></div></section>
-<section id="food"><div class="wrap"><h2>Food</h2><p class="sub">Campaign posters, banners and menu creatives for the Vizzve food-delivery app and The Cafe Garage.</p><div class="grid"><div class="card"><img src="assets/vizzve-biryani.jpg" alt="Biryani Is An Emotion"><div class="meta"><span class="tag">Campaign Poster</span><h3>Biryani Is An Emotion</h3><p>Split-tone campaign poster built around one hero dish.</p></div></div><div class="card"><img src="assets/vizzve-fries.jpg" alt="Enjoy Fry Days"><div class="meta"><span class="tag">Campaign Poster</span><h3>Enjoy Fry Days</h3><p>Falling-fries composition over the brand wordmark.</p></div></div><div class="card"><img src="assets/cafe-garage-combos.jpg" alt="The Cafe Garage - Combo Offers"><div class="meta"><span class="tag">Menu Design</span><h3>The Cafe Garage - Combo Offers</h3><p>Dense happy-hours menu organised into a scannable layout.</p></div></div><div class="card"><img src="assets/vizzve-app-phone.jpg" alt="Vizzve App - Categories"><div class="meta"><span class="tag">App Creative</span><h3>Vizzve App - Categories</h3><p>Phone-led creative with a drink splash.</p></div></div><div class="card"><img src="assets/vizzve-street-foods-poster.jpg" alt="Famous Restaurants to Street Foods"><div class="meta"><span class="tag">Campaign Poster</span><h3>Famous Restaurants to Street Foods</h3><p>Floating-food composition for the app campaign.</p></div></div><div class="card wide"><img src="assets/vizzve-spicy-grills.jpg" alt="Spicy Grills - Weekend Sale"><div class="meta"><span class="tag">Sale Banner</span><h3>Spicy Grills - Weekend Sale</h3><p>Fire-and-grill banner for app and web placements.</p></div></div><div class="card wide"><img src="assets/vizzve-feeling-hungry.jpg" alt="Feeling Hungry?"><div class="meta"><span class="tag">Campaign Banner</span><h3>Feeling Hungry?</h3><p>Pizza-led banner with a clear order call to action.</p></div></div><div class="card wide"><img src="assets/vizzve-street-foods.jpg" alt="Favorite Street Foods"><div class="meta"><span class="tag">Campaign Banner</span><h3>Favorite Street Foods</h3><p>Price-led banner with app-download call to action.</p></div></div><div class="card wide"><img src="assets/vizzve-perfect-order.jpg" alt="Perfect Food Is Born Of Perfect Order"><div class="meta"><span class="tag">Brand Banner</span><h3>Perfect Food Is Born Of Perfect Order</h3><p>Phone and splash composition for the brand.</p></div></div><div class="card wide"><img src="assets/vizzve-delivery.jpg" alt="30 Minute Delivery"><div class="meta"><span class="tag">Brand Banner</span><h3>30 Minute Delivery</h3><p>Illustrated banner communicating speed and hygiene.</p></div></div></div></div></section>
-<section id="packaging"><div class="wrap"><h2>Package Designs</h2><p class="sub">Complete pack designs for Pragathi Ghee - a family system with variants for cow ghee, buffalo ghee and a Hyderabad city edition, plus festive creatives using the packs.</p><div class="grid"><div class="card"><img src="assets/pragathi-cow-ghee-pack.jpg" alt="Pragathi Pure Cow Ghee"><div class="meta"><span class="tag">Pack Design</span><h3>Pragathi Pure Cow Ghee</h3><p>Warm rural sunrise scene with clear shelf hierarchy.</p></div></div><div class="card"><img src="assets/pragathi-buffalo-ghee-pack.jpg" alt="Pragathi Pure Buffalo Ghee"><div class="meta"><span class="tag">Pack Design</span><h3>Pragathi Pure Buffalo Ghee</h3><p>Variant in the same family system, differentiated by colour and imagery.</p></div></div><div class="card"><img src="assets/pragathi-biryani-ghee-pack.jpg" alt="Hyderabad Biryani Ka Ghee"><div class="meta"><span class="tag">Pack Design</span><h3>Hyderabad Biryani Ka Ghee</h3><p>City-edition pack pairing Charminar line art with the product story.</p></div></div><div class="card"><img src="assets/pragathi-ghee.jpg" alt="Pragathi Ghee - Independence Day"><div class="meta"><span class="tag">Festive Creative</span><h3>Pragathi Ghee - Independence Day</h3><p>Packaging-led festive creative featuring the full range.</p></div></div><div class="card"><img src="assets/pragathi-christmas.jpg" alt="Pragathi Ghee - Merry Christmas"><div class="meta"><span class="tag">Festive Creative</span><h3>Pragathi Ghee - Merry Christmas</h3><p>Seasonal poster featuring the pack range.</p></div></div></div></div></section>
-<section id="automobile"><div class="wrap"><h2>Bike Service and EV</h2><p class="sub">Posters and reels for Gobyk Premium bike service centres and SV Electric Vehicles.</p><div class="grid"><div class="card wide"><img src="assets/gobyk-carousel.jpg" alt="Gobyk Premium - Service Center Carousel"><div class="meta"><span class="tag">Carousel Design</span><h3>Gobyk Premium - Service Center Carousel</h3><p>Two-panel Instagram carousel designed as one seamless wide composition.</p></div></div><div class="card"><img src="assets/ev-magnetic-blue.jpg" alt="SV Electric Vehicles - Magnetic Blue"><div class="meta"><span class="tag">EV Launch Poster</span><h3>SV Electric Vehicles - Magnetic Blue</h3><p>Stage-lit product hero with a strong colour identity.</p></div></div><div class="card"><img src="assets/gobyk-scooter-service.jpg" alt="Gobyk - Scooter Service at Rs. 777"><div class="meta"><span class="tag">Offer Poster</span><h3>Gobyk - Scooter Service at Rs. 777</h3><p>Offer-led service poster with included-services strip.</p></div></div><div class="vcard"><video src="assets/ev-chittoor-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>SV Electric Vehicles - Launch Reel</h3><p>Store launch announcement reel for a new city opening.</p></div></div><div class="vcard"><video src="assets/gobyk-animated-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Gobyk - Animated Brand Reel</h3><p>Flat-animation brand reel for a bike service centre.</p></div></div><div class="vcard"><video src="assets/ev-purple-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>SV Electric Vehicles - Purple Stage Reel</h3><p>Stage-reveal product reel.</p></div></div><div class="vcard"><video src="assets/ev-stage-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>SV Electric Vehicles - 100% Electric Reel</h3><p>Product reveal reel for the EV range.</p></div></div></div></div></section>
-<section id="logo"><div class="wrap"><h2>Logo and Logo Animations</h2><p class="sub">Logo designs and animated logo reveals.</p><div class="grid"><div class="card"><img src="assets/logo-bh.jpg" alt="BH - Building Logo"><div class="meta"><span class="tag">Logo Design</span><h3>BH - Building Logo</h3><p>Geometric monogram combining a building form with the letter H.</p></div></div><div class="card"><img src="assets/logo-swipe-again.jpg" alt="Swipe Again"><div class="meta"><span class="tag">Logo Design</span><h3>Swipe Again</h3><p>Sharp folded-arrow mark in red and white on black.</p></div></div><div class="vcard"><video src="assets/svt-logo-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>SVT - Logo Animation</h3><p>Metallic 3D logo reveal resolving into a clean gold lockup.</p></div></div><div class="vcard"><video src="assets/logo-swipe-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Swipe Again - Logo Animation</h3><p>Animated reveal of the Swipe Again mark.</p></div></div><div class="vcard"><video src="assets/logo-10x-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Be 10X Or More - Logo Animation</h3><p>Animated brand lockup for the coaching brand.</p></div></div><div class="vcard"><video src="assets/logo-earth-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Earth Zoom - Logo Animation</h3><p>Earth-zoom intro animation.</p></div></div><div class="vcard"><video src="assets/logo-rings-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Rings - Logo Animation</h3><p>Minimal expanding-rings logo animation.</p></div></div></div></div></section>
-<section id="flyers"><div class="wrap"><h2>Flyers</h2><p class="sub">Workshop and mentoring flyers for a productivity coach.</p><div class="grid"><div class="card"><img src="assets/sarika-masterclass.jpg" alt="Masterclass on Productivity"><div class="meta"><span class="tag">Masterclass Flyer</span><h3>Masterclass on Productivity</h3><p>Price-led flyer with speaker photo and credentials.</p></div></div><div class="card"><img src="assets/sarika-mentoring.jpg" alt="10X Productivity - Mentoring Session"><div class="meta"><span class="tag">Webinar Flyer</span><h3>10X Productivity - Mentoring Session</h3><p>Information-rich flyer organised into a clean, scannable layout.</p></div></div><div class="card"><img src="assets/sarika-workshop.jpg" alt="Productive Mind Intensive workshop flyer"><div class="meta"><span class="tag">Workshop Flyer</span><h3>Productive Mind Intensive - 4 Hours Workshop</h3><p>Bold purple workshop flyer with speaker photo and session details.</p></div></div><div class="card"><img src="assets/sarika-mentoring-yellow.jpg" alt="Mentoring session flyer yellow"><div class="meta"><span class="tag">Mentoring Flyer</span><h3>Mentoring Session - Yellow Edition</h3><p>High-contrast yellow and purple mentoring flyer.</p></div></div><div class="card"><img src="assets/sarika-mentoring-blue.jpg" alt="Mentoring session flyer blue"><div class="meta"><span class="tag">Mentoring Flyer</span><h3>Mentoring Session - Blue Edition</h3><p>Blue variant of the mentoring session flyer series.</p></div></div></div></div></section>
-<section id="opening"><div class="wrap"><h2>Opening Soon Posters</h2><p class="sub">Store launch posters for franchise outlets and new stores.</p><div class="grid"><div class="card"><img src="assets/chai-amruth-opening-tandoor.jpg" alt="Chai Amruth - Opening Soon, Tandoor"><div class="meta"><span class="tag">Opening Soon</span><h3>Chai Amruth - Opening Soon, Tandoor</h3><p>Illustrated storefront poster for a franchise launch.</p></div></div><div class="card"><img src="assets/chai-opening-kanakapura.jpg" alt="Chai Amruth - Opening Soon, Kanakapura"><div class="meta"><span class="tag">Opening Soon</span><h3>Chai Amruth - Opening Soon, Kanakapura</h3><p>Isometric illustrated outlet poster.</p></div></div><div class="card"><img src="assets/chai-grand-opening-davanagere.jpg" alt="Chai Amruth - Grand Opening, Davanagere"><div class="meta"><span class="tag">Grand Opening</span><h3>Chai Amruth - Grand Opening, Davanagere</h3><p>Storefront illustration with launch date and address.</p></div></div><div class="card"><img src="assets/grand-opening-poster.jpg" alt="Grand Opening Poster"><div class="meta"><span class="tag">Grand Opening</span><h3>Grand Opening Poster</h3><p>Elegant red-and-gold launch invitation design.</p></div></div></div></div></section>
-<section id="instagram"><div class="wrap"><h2>Instagram Posters and Reels</h2><p class="sub">Brand merchandise, seasonal posters and edited talking-head reels with captions and graphics.</p><div class="grid"><div class="vcard"><video src="assets/sarika-reel-questions.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Productivity Reel - 10 Minutes, 3 Questions</h3><p>Edited reel with captions, graphics and b-roll.</p></div></div><div class="vcard"><video src="assets/sarika-reel-morning.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Productivity Reel - Morning Routine</h3><p>Edited reel with captions and illustrated overlays.</p></div></div></div></div></section>
-<section id="mockups"><div class="wrap"><h2>Mockups</h2><p class="sub">Brand merchandise and product mockup presentations.</p><div class="grid"><div class="card wide"><img src="assets/mh-events-tshirt.jpg" alt="M and H Events - T-Shirt Design"><div class="meta"><span class="tag">T-Shirt Mockup</span><h3>M and H Events - T-Shirt Design</h3><p>Front and back polo design with the event brand mark.</p></div></div></div></div></section><section id="promoting"><div class="wrap"><h2>Promoting Animations</h2><p class="sub">Product motion video, promotion animations for a handmade bag brand and a lift manufacturer, plus an explainer animation.</p><div class="grid"><div class="vcard wide"><video src="assets/krome-air-cooler-motion.mp4" controls loop playsinline preload="metadata"></video><div class="meta"><span class="tag">Product Motion Video</span><h3>Krome Air Cooler - Product Motion Video</h3><p>40-second product motion video with feature scenes, cooling, tank, modes, swing and timer highlights.</p></div></div><div class="card"><img src="assets/mario-elite-bucket.jpg" alt="Mario Elite Bucket - In Brown"><div class="meta"><span class="tag">Product Poster</span><h3>Mario Elite Bucket - In Brown</h3><p>Clean product poster for the handmade woven bag range.</p></div></div><div class="vcard"><video src="assets/mario-bag-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Elite Mario - Tan and Cream Reel</h3><p>Product promotion reel for the bag range.</p></div></div><div class="vcard"><video src="assets/bucket-bag-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Round Oven Bucket Bag Reel</h3><p>Product range promotion reel.</p></div></div><div class="vcard"><video src="assets/unitech-elevator-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Unitech Lifts - Animated Reel</h3><p>Character-led animation introducing the lift range.</p></div></div><div class="vcard"><video src="assets/invest-sectors-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Invest in Sectors - Animation</h3><p>Illustrated city explainer animation.</p></div></div></div></div></section>
-<section id="realestate"><div class="wrap"><h2>Real Estate</h2><p class="sub">Drone-led plot promotion reels with brand overlays and layout highlights.</p><div class="grid"><div class="vcard"><video src="assets/real-estate-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>JS Gardens - Real Estate Reel</h3><p>Aerial layout tour with brand overlays.</p></div></div><div class="vcard"><video src="assets/jmc-gardens-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>JMC Gardens - Real Estate Reel</h3><p>Aerial promotion reel for the plotted development.</p></div></div><div class="vcard"><video src="assets/hoskote-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Hoskote - Real Estate Reel</h3><p>Aerial promotion reel for the Hoskote layout.</p></div></div><div class="vcard"><video src="assets/layout-vemu-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Layout Near Vemu College - Real Estate Reel</h3><p>Drone-led layout promotion reel near Vemu College.</p></div></div></div></div></section>
-<section id="about"><div class="wrap">
-<h2>About me</h2>
-<div class="about">
-<div>
-<p>I have spent 4+ years as a freelance graphic designer and content editor, creating work for cafe and food brands, automobile businesses, real estate clients, coaches and startups. My strength is executing inside an existing brand system - matching a client's theme, colours and references - while making sensible design calls wherever the guidelines leave room.</p>
-<p>Day to day I design Instagram posters and reels, packaging, flyers, logos and logo animations, and UI screens. I am based in Chittoor, Andhra Pradesh, and I work remotely with clients across India.</p>
-<p>Full work archive: <a href="https://drive.google.com/drive/folders/174NzYEXBijAoWOrB_Wwvxp3yBjFiF3my?usp=sharing" target="_blank" rel="noopener">Google Drive portfolio</a></p>
+<section id="featured" class="featured" aria-roledescription="carousel" aria-label="Featured projects"><div class="wrap"><div class="feat-shell">
+<div class="feat-grid" id="featGrid">
+ <div class="feat-media"><span class="feat-badge" id="featBadge">FEATURED / 01</span><button type="button" class="feat-next" id="featNextTop" aria-label="Next featured project">&#8594;</button><div id="featMedia"></div></div>
+ <div class="feat-copy"><span class="pill">Featured Project</span><div class="feat-kicker" id="featKicker"></div><h2 id="featTitle"></h2><p id="featDesc"></p><div class="tags" id="featTags"></div><a class="btn" id="featLink" href="#ui">View project &#8599;</a></div>
+ <aside class="feat-side"><h4><span>More selected work</span><span id="featTotal"></span></h4><div class="mini" id="featMini"></div></aside>
 </div>
-<div class="tools">
-<h3>Tools I work with</h3>
-<ul>
-<li>Adobe Photoshop</li>
-<li>Adobe Illustrator</li>
-<li>Adobe After Effects</li>
-<li>DaVinci Resolve - basic video editing</li>
-<li>Figma - UI design</li>
-</ul>
-</div>
-</div>
-</div></section>
+<div class="feat-controls"><button type="button" class="arrow" id="featPrev" aria-label="Previous featured project">&#8592;</button><button type="button" class="arrow primary" id="featNext" aria-label="Next featured project">&#8594;</button><span class="counter" id="featCounter" aria-live="polite">01 / 04</span><div class="progress"><i id="featProgress"></i></div></div>
+</div></div></section>
 
-<section id="contact" class="contact"><div class="wrap">
+<section id="ui" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">01</span><div><h2>UI Design</h2><p class="sub">App and web interfaces - shopping, property and health products designed screen by screen.</p></div><span class="sec-count">3 projects</span></div>
+<div class="grid"><div class="card full"><img loading="lazy" src="assets/pragathi-app-ui.jpg" alt="Pragathi Ghee - Shopping App"><div class="meta"><span class="tag">Mobile App UI</span><h3>Pragathi Ghee - Shopping App</h3><p>Home, product listing, product detail and cart screens from the full app design.</p><a class="pdf-link" href="assets/pragathi-ghee-ui.pdf" target="_blank" rel="noopener">Open full UI design PDF (41 pages) &#8599;</a></div></div><div class="card"><img loading="lazy" src="assets/oph-ui.jpg" alt="OPH - Property Platform"><div class="meta"><span class="tag">Web UI</span><h3>OPH - Property Platform</h3><p>Listing and search screens from the web platform design.</p><a class="pdf-link" href="assets/oph-ui.pdf" target="_blank" rel="noopener">Open full UI design PDF (17 pages) &#8599;</a></div></div><div class="card wide"><img loading="lazy" src="assets/health-app-ui.jpg" alt="Health Records App"><div class="meta"><span class="tag">Health App UI</span><h3>Health Records App</h3><p>Clean interface presentation with a calm, trustworthy visual language.</p></div></div></div></div></section>
+<section id="cafe" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">02</span><div><h2>Cafe</h2><p class="sub">Posters and reels for Chai Amruth and Hype Cafe and Bistro - launches, splash creatives and seasonal campaigns inside each brand theme.</p></div><span class="sec-count">13 projects</span></div>
+<div class="grid"><div class="card wide"><img loading="lazy" src="assets/tapioca-milkshake.jpg" alt="Tapioca Milkshake Launch"><div class="meta"><span class="tag">Product Launch</span><h3>Tapioca Milkshake Launch</h3><p>Bold product-first poster for a new menu launch.</p></div></div><div class="card"><img loading="lazy" src="assets/lemon-tea.jpg" alt="Lemon Tea - Splash Creative"><div class="meta"><span class="tag">Social Creative</span><h3>Lemon Tea - Splash Creative</h3><p>Bright, scroll-stopping product splash composition.</p></div></div><div class="card"><img loading="lazy" src="assets/hype-pizza.jpg" alt="Hype Cafe and Bistro - Pizza"><div class="meta"><span class="tag">Cafe Promotion</span><h3>Hype Cafe and Bistro - Pizza</h3><p>Playful typography worked into the product itself.</p></div></div><div class="card"><img loading="lazy" src="assets/chocolate-lassi.jpg" alt="Chocolate Lassi"><div class="meta"><span class="tag">Product Creative</span><h3>Chocolate Lassi</h3><p>Rich, indulgent composition with layered splash elements.</p></div></div><div class="card"><img loading="lazy" src="assets/strawberry-melt.jpg" alt="You Make Me Melt"><div class="meta"><span class="tag">Product Creative</span><h3>You Make Me Melt</h3><p>Soft product creative with motion-blur accents.</p></div></div><div class="card"><img loading="lazy" src="assets/orange-mojito.jpg" alt="Orange Mojito"><div class="meta"><span class="tag">Beverage Creative</span><h3>Orange Mojito</h3><p>Golden-hour beverage scene with hand-lettered headline.</p></div></div><div class="card"><img loading="lazy" src="assets/elaichi-tea.jpg" alt="Elaichi Tea"><div class="meta"><span class="tag">Social Creative</span><h3>Elaichi Tea</h3><p>Calm, scenic creative connecting the product to its origin.</p></div></div><div class="card"><img loading="lazy" src="assets/vanilla-tea.jpg" alt="Vanilla Tea"><div class="meta"><span class="tag">Social Creative</span><h3>Vanilla Tea</h3><p>Bright landscape creative for the tea range.</p></div></div><div class="card"><img loading="lazy" src="assets/chai-rainy-day.jpg" alt="Rainy Day Tea"><div class="meta"><span class="tag">Illustration Poster</span><h3>Rainy Day Tea</h3><p>Illustrated monsoon moment for the brand.</p></div></div><div class="card"><img loading="lazy" src="assets/chai-friendship-day.jpg" alt="Friendship Day"><div class="meta"><span class="tag">Seasonal Poster</span><h3>Friendship Day</h3><p>Illustrated group scene for a seasonal campaign.</p></div></div><div class="vcard"><video src="assets/rain-tea-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Chai Amruth - Rainy Day Reel</h3><p>Animated illustration reel built around a monsoon tea moment.</p></div></div><div class="vcard"><video src="assets/hype-tea-time-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Hype Cafe - Tea Time Reel</h3><p>Concept reel contrasting day and evening tea moods.</p></div></div><div class="vcard tall45 wide"><video src="assets/chai-pov-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Chai Amruth - POV Evening Reel</h3><p>Evening tea point-of-view reel.</p></div></div></div></div></section>
+<section id="food" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">03</span><div><h2>Food</h2><p class="sub">Campaign posters, banners and menu creatives for the Vizzve food-delivery app and The Cafe Garage.</p></div><span class="sec-count">10 projects</span></div>
+<div class="grid"><div class="card wide"><img loading="lazy" src="assets/vizzve-spicy-grills.jpg" alt="Spicy Grills - Weekend Sale"><div class="meta"><span class="tag">Sale Banner</span><h3>Spicy Grills - Weekend Sale</h3><p>Fire-and-grill banner for app and web placements.</p></div></div><div class="card"><img loading="lazy" src="assets/vizzve-biryani.jpg" alt="Biryani Is An Emotion"><div class="meta"><span class="tag">Campaign Poster</span><h3>Biryani Is An Emotion</h3><p>Split-tone campaign poster built around one hero dish.</p></div></div><div class="card wide"><img loading="lazy" src="assets/vizzve-feeling-hungry.jpg" alt="Feeling Hungry?"><div class="meta"><span class="tag">Campaign Banner</span><h3>Feeling Hungry?</h3><p>Pizza-led banner with a clear order call to action.</p></div></div><div class="card"><img loading="lazy" src="assets/vizzve-fries.jpg" alt="Enjoy Fry Days"><div class="meta"><span class="tag">Campaign Poster</span><h3>Enjoy Fry Days</h3><p>Falling-fries composition over the brand wordmark.</p></div></div><div class="card wide"><img loading="lazy" src="assets/vizzve-street-foods.jpg" alt="Favorite Street Foods"><div class="meta"><span class="tag">Campaign Banner</span><h3>Favorite Street Foods</h3><p>Price-led banner with app-download call to action.</p></div></div><div class="card"><img loading="lazy" src="assets/cafe-garage-combos.jpg" alt="The Cafe Garage - Combo Offers"><div class="meta"><span class="tag">Menu Design</span><h3>The Cafe Garage - Combo Offers</h3><p>Dense happy-hours menu organised into a scannable layout.</p></div></div><div class="card wide"><img loading="lazy" src="assets/vizzve-perfect-order.jpg" alt="Perfect Food Is Born Of Perfect Order"><div class="meta"><span class="tag">Brand Banner</span><h3>Perfect Food Is Born Of Perfect Order</h3><p>Phone and splash composition for the brand.</p></div></div><div class="card"><img loading="lazy" src="assets/vizzve-app-phone.jpg" alt="Vizzve App - Categories"><div class="meta"><span class="tag">App Creative</span><h3>Vizzve App - Categories</h3><p>Phone-led creative with a drink splash.</p></div></div><div class="card wide"><img loading="lazy" src="assets/vizzve-delivery.jpg" alt="30 Minute Delivery"><div class="meta"><span class="tag">Brand Banner</span><h3>30 Minute Delivery</h3><p>Illustrated banner communicating speed and hygiene.</p></div></div><div class="card"><img loading="lazy" src="assets/vizzve-street-foods-poster.jpg" alt="Famous Restaurants to Street Foods"><div class="meta"><span class="tag">Campaign Poster</span><h3>Famous Restaurants to Street Foods</h3><p>Floating-food composition for the app campaign.</p></div></div></div></div></section>
+<section id="packaging" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">04</span><div><h2>Package Designs</h2><p class="sub">A complete pack family for Pragathi Ghee - cow, buffalo and Hyderabad city editions, plus festive creatives.</p></div><span class="sec-count">5 projects</span></div>
+<div class="grid"><div class="card wide"><img loading="lazy" src="assets/pragathi-cow-ghee-pack.jpg" alt="Pragathi Pure Cow Ghee"><div class="meta"><span class="tag">Pack Design</span><h3>Pragathi Pure Cow Ghee</h3><p>Warm rural sunrise scene with clear shelf hierarchy.</p></div></div><div class="card"><img loading="lazy" src="assets/pragathi-buffalo-ghee-pack.jpg" alt="Pragathi Pure Buffalo Ghee"><div class="meta"><span class="tag">Pack Design</span><h3>Pragathi Pure Buffalo Ghee</h3><p>Variant in the same family system, differentiated by colour and imagery.</p></div></div><div class="card"><img loading="lazy" src="assets/pragathi-biryani-ghee-pack.jpg" alt="Hyderabad Biryani Ka Ghee"><div class="meta"><span class="tag">Pack Design</span><h3>Hyderabad Biryani Ka Ghee</h3><p>City-edition pack pairing Charminar line art with the product story.</p></div></div><div class="card"><img loading="lazy" src="assets/pragathi-ghee.jpg" alt="Pragathi Ghee - Independence Day"><div class="meta"><span class="tag">Festive Creative</span><h3>Pragathi Ghee - Independence Day</h3><p>Packaging-led festive creative featuring the full range.</p></div></div><div class="card"><img loading="lazy" src="assets/pragathi-christmas.jpg" alt="Pragathi Ghee - Merry Christmas"><div class="meta"><span class="tag">Festive Creative</span><h3>Pragathi Ghee - Merry Christmas</h3><p>Seasonal poster featuring the pack range.</p></div></div></div></div></section>
+<section id="automobile" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">05</span><div><h2>Bike Service and EV</h2><p class="sub">Posters, carousels and reels for Gobyk Premium bike service and SV Electric Vehicles.</p></div><span class="sec-count">8 projects</span></div>
+<div class="grid"><div class="card wide"><img loading="lazy" src="assets/gobyk-carousel.jpg" alt="Gobyk Premium - Service Center Carousel"><div class="meta"><span class="tag">Carousel Design</span><h3>Gobyk Premium - Service Center Carousel</h3><p>Two-panel Instagram carousel designed as one seamless wide composition.</p></div></div><div class="card"><img loading="lazy" src="assets/ev-magnetic-blue.jpg" alt="SV Electric Vehicles - Magnetic Blue"><div class="meta"><span class="tag">EV Launch Poster</span><h3>SV Electric Vehicles - Magnetic Blue</h3><p>Stage-lit product hero with a strong colour identity.</p></div></div><div class="card"><img loading="lazy" src="assets/gobyk-scooter-service.jpg" alt="Gobyk - Scooter Service at Rs. 777"><div class="meta"><span class="tag">Offer Poster</span><h3>Gobyk - Scooter Service at Rs. 777</h3><p>Offer-led service poster with included-services strip.</p></div></div><div class="vcard square"><video src="assets/ev-chittoor-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>SV Electric Vehicles - Launch Reel</h3><p>Store launch announcement reel for a new city opening.</p></div></div><div class="vcard"><video src="assets/gobyk-animated-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Gobyk - Animated Brand Reel</h3><p>Flat-animation brand reel for a bike service centre.</p></div></div><div class="vcard"><video src="assets/ev-purple-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>SV Electric Vehicles - Purple Stage Reel</h3><p>Stage-reveal product reel.</p></div></div><div class="vcard"><video src="assets/ev-stage-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>SV Electric Vehicles - 100% Electric Reel</h3><p>Product reveal reel for the EV range.</p></div></div><div class="card"><img loading="lazy" src="assets/gobyk-accessories.jpg" alt="Gobyk - Accessories"><div class="meta"><span class="tag">Accessories Creative</span><h3>Gobyk - Accessories</h3><p>Accessories range creative for the bike service brand.</p></div></div></div></div></section>
+<section id="logo" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">06</span><div><h2>Logo and Logo Animations</h2><p class="sub">Logo marks and animated reveals that resolve into clean brand lockups.</p></div><span class="sec-count">7 projects</span></div>
+<div class="grid grid-2"><div class="card"><img loading="lazy" src="assets/logo-bh.jpg" alt="BH - Building Logo"><div class="meta"><span class="tag">Logo Design</span><h3>BH - Building Logo</h3><p>Geometric monogram combining a building form with the letter H.</p></div></div><div class="card"><img loading="lazy" src="assets/logo-swipe-again.jpg" alt="Swipe Again"><div class="meta"><span class="tag">Logo Design</span><h3>Swipe Again</h3><p>Sharp folded-arrow mark in red and white on black.</p></div></div><div class="vcard land"><video src="assets/svt-logo-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>SVT - Logo Animation</h3><p>Metallic 3D logo reveal resolving into a clean gold lockup.</p></div></div><div class="vcard land"><video src="assets/logo-swipe-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Swipe Again - Logo Animation</h3><p>Animated reveal of the Swipe Again mark.</p></div></div><div class="vcard land"><video src="assets/logo-10x-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Be 10X Or More - Logo Animation</h3><p>Animated brand lockup for the coaching brand.</p></div></div><div class="vcard land"><video src="assets/logo-earth-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Earth Zoom - Logo Animation</h3><p>Earth-zoom intro animation.</p></div></div><div class="vcard land full"><video src="assets/logo-rings-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Rings - Logo Animation</h3><p>Minimal expanding-rings logo animation.</p></div></div></div></div></section>
+<section id="flyers" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">07</span><div><h2>Flyers</h2><p class="sub">Workshop and mentoring flyers - information-rich layouts that stay scannable.</p></div><span class="sec-count">5 projects</span></div>
+<div class="grid"><div class="card wide"><img loading="lazy" src="assets/sarika-masterclass.jpg" alt="Masterclass on Productivity"><div class="meta"><span class="tag">Masterclass Flyer</span><h3>Masterclass on Productivity</h3><p>Price-led flyer with speaker photo and credentials.</p></div></div><div class="card"><img loading="lazy" src="assets/sarika-mentoring.jpg" alt="10X Productivity - Mentoring Session"><div class="meta"><span class="tag">Webinar Flyer</span><h3>10X Productivity - Mentoring Session</h3><p>Information-rich flyer organised into a clean, scannable layout.</p></div></div><div class="card"><img loading="lazy" src="assets/sarika-workshop.jpg" alt="Productive Mind Intensive workshop flyer"><div class="meta"><span class="tag">Workshop Flyer</span><h3>Productive Mind Intensive - 4 Hours Workshop</h3><p>Bold purple workshop flyer with speaker photo and session details.</p></div></div><div class="card"><img loading="lazy" src="assets/sarika-mentoring-yellow.jpg" alt="Mentoring session flyer yellow"><div class="meta"><span class="tag">Mentoring Flyer</span><h3>Mentoring Session - Yellow Edition</h3><p>High-contrast yellow and purple mentoring flyer.</p></div></div><div class="card"><img loading="lazy" src="assets/sarika-mentoring-blue.jpg" alt="Mentoring session flyer blue"><div class="meta"><span class="tag">Mentoring Flyer</span><h3>Mentoring Session - Blue Edition</h3><p>Blue variant of the mentoring session flyer series.</p></div></div></div></div></section>
+<section id="opening" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">08</span><div><h2>Opening Soon Posters</h2><p class="sub">Store launch posters for franchise outlets and new stores.</p></div><span class="sec-count">4 projects</span></div>
+<div class="grid grid-2"><div class="card"><img loading="lazy" src="assets/chai-amruth-opening-tandoor.jpg" alt="Chai Amruth - Opening Soon, Tandoor"><div class="meta"><span class="tag">Opening Soon</span><h3>Chai Amruth - Opening Soon, Tandoor</h3><p>Illustrated storefront poster for a franchise launch.</p></div></div><div class="card"><img loading="lazy" src="assets/chai-opening-kanakapura.jpg" alt="Chai Amruth - Opening Soon, Kanakapura"><div class="meta"><span class="tag">Opening Soon</span><h3>Chai Amruth - Opening Soon, Kanakapura</h3><p>Isometric illustrated outlet poster.</p></div></div><div class="card"><img loading="lazy" src="assets/chai-grand-opening-davanagere.jpg" alt="Chai Amruth - Grand Opening, Davanagere"><div class="meta"><span class="tag">Grand Opening</span><h3>Chai Amruth - Grand Opening, Davanagere</h3><p>Storefront illustration with launch date and address.</p></div></div><div class="card"><img loading="lazy" src="assets/grand-opening-poster.jpg" alt="Grand Opening Poster"><div class="meta"><span class="tag">Grand Opening</span><h3>Grand Opening Poster</h3><p>Elegant red-and-gold launch invitation design.</p></div></div></div></div></section>
+<section id="instagram" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">09</span><div><h2>Instagram Posters and Reels</h2><p class="sub">Edited talking-head reels with captions, graphics and b-roll.</p></div><span class="sec-count">2 projects</span></div>
+<div class="grid grid-2 grid-narrow"><div class="vcard"><video src="assets/sarika-reel-questions.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Productivity Reel - 10 Minutes, 3 Questions</h3><p>Edited reel with captions, graphics and b-roll.</p></div></div><div class="vcard"><video src="assets/sarika-reel-morning.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Productivity Reel - Morning Routine</h3><p>Edited reel with captions and illustrated overlays.</p></div></div></div></div></section>
+<section id="mockups" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">10</span><div><h2>Mockups</h2><p class="sub">Brand merchandise and product mockup presentations.</p></div><span class="sec-count">1 project</span></div>
+<div class="grid"><div class="card full"><img loading="lazy" src="assets/mh-events-tshirt.jpg" alt="M and H Events - T-Shirt Design"><div class="meta"><span class="tag">T-Shirt Mockup</span><h3>M and H Events - T-Shirt Design</h3><p>Front and back polo design with the event brand mark.</p></div></div></div></div></section>
+<section id="promoting" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">11</span><div><h2>Promoting Animations</h2><p class="sub">Product motion video and promotion animations for bags, lifts and explainers.</p></div><span class="sec-count">6 projects</span></div>
+<div class="grid"><div class="vcard wide"><video src="assets/krome-air-cooler-motion.mp4" poster="assets/krome-air-cooler-poster.jpg" controls loop playsinline preload="metadata"></video><div class="meta"><span class="tag">Product Motion Video</span><h3>Krome Air Cooler - Product Motion Video</h3><p>40-second product motion video with feature scenes, cooling, tank, modes, swing and timer highlights.</p></div></div><div class="vcard"><video src="assets/mario-bag-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Elite Mario - Tan and Cream Reel</h3><p>Product promotion reel for the bag range.</p></div></div><div class="card wide"><img loading="lazy" src="assets/mario-elite-bucket.jpg" alt="Mario Elite Bucket - In Brown"><div class="meta"><span class="tag">Product Poster</span><h3>Mario Elite Bucket - In Brown</h3><p>Clean product poster for the handmade woven bag range.</p></div></div><div class="vcard"><video src="assets/bucket-bag-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Round Oven Bucket Bag Reel</h3><p>Product range promotion reel.</p></div></div><div class="vcard"><video src="assets/unitech-elevator-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Unitech Lifts - Animated Reel</h3><p>Character-led animation introducing the lift range.</p></div></div><div class="vcard land wide"><video src="assets/invest-sectors-animation.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Invest in Sectors - Animation</h3><p>Illustrated city explainer animation.</p></div></div></div></div></section>
+<section id="realestate" class="work-section reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">12</span><div><h2>Real Estate</h2><p class="sub">Drone-led plot promotion reels with brand overlays and layout highlights.</p></div><span class="sec-count">4 projects</span></div>
+<div class="grid grid-2"><div class="vcard"><video src="assets/real-estate-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>JS Gardens - Real Estate Reel</h3><p>Aerial layout tour with brand overlays.</p></div></div><div class="vcard"><video src="assets/jmc-gardens-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>JMC Gardens - Real Estate Reel</h3><p>Aerial promotion reel for the plotted development.</p></div></div><div class="vcard land"><video src="assets/hoskote-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Hoskote - Real Estate Reel</h3><p>Aerial promotion reel for the Hoskote layout.</p></div></div><div class="vcard"><video src="assets/layout-vemu-reel.mp4" controls muted loop playsinline preload="metadata"></video><div class="meta"><h3>Layout Near Vemu College - Real Estate Reel</h3><p>Drone-led layout promotion reel near Vemu College.</p></div></div></div></div></section>
+
+<section id="about" class="about reveal"><div class="wrap">
+<div class="sec-head"><span class="sec-num">13</span><div><h2>About me</h2><p class="sub">Designer, content editor and motion maker working remotely from Chittoor, India.</p></div></div>
+<div class="about-grid">
+<div class="panel"><p>I have spent 4+ years as a graphic designer and content editor, creating work for cafe and food brands, automobile businesses, real estate clients, coaches and startups. My strength is executing inside an existing brand system - matching a client's theme, colours and references - while making sensible design calls wherever the guidelines leave room.</p>
+<p>Day to day I design UI screens, Instagram posters and reels, packaging, flyers, logos and logo animations. I work remotely with clients across India.</p></div>
+<div class="panel tools"><h3>Tools I work with</h3><ul><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>Adobe After Effects</li><li>Figma - UI design</li><li>DaVinci Resolve - basic video editing</li></ul></div>
+</div></div></section>
+
+<section id="contact" class="contact reveal"><div class="wrap">
 <h2>Let's build something people stop scrolling for.</h2>
-<p>Open to remote graphic design, content design and motion roles, and select freelance projects.</p>
+<p>Open to remote graphic design, UI, content design and motion roles, and select freelance projects.</p>
 <a class="btn" href="mailto:tejkurapati68@gmail.com">tejkurapati68@gmail.com</a>
 </div></section>
+</main><footer><div class="wrap">TEJ KUMAR - Graphic Designer and Content Editor - Chittoor, India - Working remotely</div></footer>
 
-<footer><div class="wrap">Tej Kumar - Graphic Designer and Content Editor - Chittoor, India - Working remotely</div></footer>
-<script>
-(function(){var hero=document.querySelector('.hero');if(!hero)return;
-window.addEventListener('mousemove',function(e){
-var x=(e.clientX/window.innerWidth-.5)*36;
-var y=(e.clientY/window.innerHeight-.5)*36;
-hero.style.setProperty('--px',x+'px');
-hero.style.setProperty('--py',y+'px');
-});})();
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full size design preview"><button type="button" class="close" aria-label="Close preview">&#215;</button><figure><img alt="Full size design"><figcaption id="lbCap"></figcaption></figure></div>
+<script>document.documentElement.classList.add("js");
+var featured=[
+ {kicker:'UI Design / Selected Work',title:'Pragathi Ghee - Shopping App',desc:'Home, listing, product detail and cart screens from a complete shopping app design, with the full UI design available as a PDF.',tags:['Mobile App UI','Figma','E-commerce'],img:'assets/pragathi-app-ui.jpg',link:'#ui'},
+ {kicker:'Packaging / Selected Work',title:'Pragathi Ghee - Pack Family',desc:'A complete packaging system with cow ghee, buffalo ghee and a Hyderabad city edition - one family, clear shelf hierarchy.',tags:['Pack Design','Branding','Print'],img:'assets/pragathi-cow-ghee-pack.jpg',link:'#packaging'},
+ {kicker:'Cafe / Selected Work',title:'Tapioca Milkshake - Product Launch',desc:'Bold product-first launch poster for a cafe menu drop, built to stop the scroll in the first second.',tags:['Social Media','Product Launch','Poster'],img:'assets/tapioca-milkshake.jpg',link:'#cafe'},
+ {kicker:'Motion / Selected Work',title:'Krome Air Cooler - Product Motion',desc:'40-second product motion video with feature scenes covering cooling, tank, modes, swing and timer highlights.',tags:['Motion Design','After Effects','Product Video'],video:'assets/krome-air-cooler-motion.mp4',poster:'assets/krome-air-cooler-poster.jpg',link:'#promoting'}
+];
+var fi=0,timer=null;
+function renderFeatured(){
+ var f=featured[fi],grid=document.getElementById('featGrid');
+ grid.classList.remove('fade');void grid.offsetWidth;grid.classList.add('fade');
+ document.getElementById('featBadge').textContent='FEATURED / '+String(fi+1).padStart(2,'0');
+ document.getElementById('featMedia').innerHTML=f.video?'<video src="'+f.video+'" poster="'+f.poster+'" controls loop playsinline preload="metadata"></video>':'<img src="'+f.img+'" alt="'+f.title+'">';
+ document.getElementById('featKicker').textContent=f.kicker;
+ document.getElementById('featTitle').textContent=f.title;
+ document.getElementById('featDesc').textContent=f.desc;
+ document.getElementById('featTags').innerHTML=f.tags.map(function(t){return '<span>'+t+'</span>'}).join('');
+ document.getElementById('featLink').href=f.link;
+ document.getElementById('featCounter').textContent=String(fi+1).padStart(2,'0')+' / '+String(featured.length).padStart(2,'0');
+ document.getElementById('featTotal').textContent=String(featured.length).padStart(2,'0')+' PROJECTS';
+ document.getElementById('featProgress').style.width=((fi+1)/featured.length*100)+'%';
+ var mini='';
+ for(var k=1;k<=2;k++){var n=featured[(fi+k)%featured.length],idx=(fi+k)%featured.length;
+  mini+='<button type="button" aria-label="Show featured project: '+n.title+'" data-i="'+idx+'"><img src="'+(n.img||n.poster)+'" alt="'+n.title+'"><div><small>'+n.kicker.split('/')[0]+'</small><strong>'+n.title+'</strong></div></button>';}
+ document.getElementById('featMini').innerHTML=mini;
+ document.querySelectorAll('#featMini button').forEach(function(b){b.onclick=function(){fi=+b.dataset.i;renderFeatured();restart();}});
+}
+function step(d){fi=(fi+d+featured.length)%featured.length;renderFeatured();restart();}
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,hovering=false,focused=false;
+function restart(){clearInterval(timer);if(reduced||hovering||focused||document.hidden)return;var v=document.querySelector('#featMedia video');if(v&&!v.paused)return;timer=setInterval(function(){fi=(fi+1)%featured.length;renderFeatured();restart();},6500);}
+document.getElementById('featNext').onclick=function(){step(1)};
+document.getElementById('featNextTop').onclick=function(){step(1)};
+document.getElementById('featPrev').onclick=function(){step(-1)};
+var shell=document.querySelector('.feat-shell');
+shell.addEventListener('mouseenter',function(){hovering=true;clearInterval(timer)});
+shell.addEventListener('mouseleave',function(){hovering=false;restart()});
+shell.addEventListener('focusin',function(){focused=true;clearInterval(timer)});
+shell.addEventListener('focusout',function(){focused=false;restart()});
+document.addEventListener('visibilitychange',restart);
+shell.addEventListener('play',function(){clearInterval(timer)},true);
+shell.addEventListener('pause',restart,true);
+shell.addEventListener('keydown',function(e){if(e.target.closest('video'))return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+var tx=null;shell.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+shell.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>45)step(dx<0?1:-1);tx=null},{passive:true});
+renderFeatured();restart();
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+var lb=document.getElementById('lightbox'),limg=lb.querySelector('img'),lbCap=document.getElementById('lbCap'),lastFocus=null;
+function closeLb(){lb.classList.remove('open');limg.removeAttribute('src');if(lastFocus)lastFocus.focus();}
+document.querySelectorAll('.card img').forEach(function(el){el.setAttribute('tabindex','0');el.setAttribute('role','button');el.setAttribute('aria-label','View full size: '+el.alt);
+ function open(){lastFocus=el;limg.src=el.src;limg.alt=el.alt;lbCap.textContent=el.alt;lb.classList.add('open');lb.querySelector('.close').focus();}
+ el.addEventListener('click',open);el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});
+lb.addEventListener('click',function(e){if(e.target===lb||e.target.closest('.close'))closeLb();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))closeLb();});
+
+var glow=document.querySelector('.cursor-glow'),gx=innerWidth/2,gy=innerHeight*.28,tx2=gx,ty2=gy;
+if(reduced||matchMedia('(hover:none)').matches){glow.style.display='none';}else{
+addEventListener('mousemove',function(e){tx2=e.clientX;ty2=e.clientY});
+(function loop(){gx+=(tx2-gx)*.07;gy+=(ty2-gy)*.07;glow.style.left=gx+'px';glow.style.top=gy+'px';requestAnimationFrame(loop)})();}
 </script>
-<div class="lightbox" id="lightbox"><button class="close" aria-label="Close">x</button><img alt="Full size design"></div>
 <script>
-(function(){var lb=document.getElementById('lightbox'),img=lb.querySelector('img');
-document.querySelectorAll('.card img').forEach(function(el){el.addEventListener('click',function(){img.src=el.src;img.alt=el.alt;lb.classList.add('open');});});
-lb.addEventListener('click',function(){lb.classList.remove('open');img.src='';});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'){lb.classList.remove('open');img.src='';}});
+(function(){
+"use strict";
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+/* Decor: progress, orbs, back-to-top (no background outline text) */
+var prog=document.createElement('div');prog.className='scroll-progress';prog.setAttribute('aria-hidden','true');document.body.appendChild(prog);
+['orb orb-a','orb orb-b','orb orb-c'].forEach(function(c){var o=document.createElement('div');o.className=c;o.setAttribute('aria-hidden','true');document.body.appendChild(o);});
+var hero=document.querySelector('.hero');
+var topBtn=document.createElement('button');topBtn.type='button';topBtn.className='back-top';topBtn.innerHTML='&#8593;';topBtn.setAttribute('aria-label','Back to top');
+topBtn.addEventListener('click',function(){scrollTo({top:0,behavior:reduced?'auto':'smooth'});});document.body.appendChild(topBtn);
+
+/* Staggered reveals for every section's children */
+var rvEls=[];
+document.querySelectorAll('.feat-shell,.sec-head,.panel,.contact h2,.contact p,.contact .btn,.stat').forEach(function(el){el.classList.add('rv');rvEls.push(el);});
+document.querySelectorAll('.grid').forEach(function(grid){
+ Array.prototype.forEach.call(grid.children,function(el,i){
+  el.classList.add('rv');el.style.setProperty('--d',((i%3)*95)+'ms');rvEls.push(el);
+ });
+});
+if(reduced||!('IntersectionObserver' in window)){
+ rvEls.forEach(function(el){el.classList.add('in');});
+ document.querySelectorAll('.sec-head').forEach(function(el){el.classList.add('in');});
+}else{
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+ });},{threshold:.1,rootMargin:'0px 0px -7% 0px'});
+ rvEls.forEach(function(el){io.observe(el);});
+}
+
+/* Animated stat counters */
+var stats=document.querySelectorAll('.stat b[data-count]');
+function runCount(el){
+ var end=parseFloat(el.getAttribute('data-count')),suffix=el.getAttribute('data-suffix')||'',t0=null;
+ if(reduced){el.textContent=end+suffix;return;}
+ function tick(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/1300),e=1-Math.pow(1-k,3);
+  el.textContent=Math.round(end*e)+suffix;if(k<1)requestAnimationFrame(tick);}
+ requestAnimationFrame(tick);
+}
+if('IntersectionObserver' in window){
+ var sio=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){runCount(e.target);sio.unobserve(e.target);}
+ });},{threshold:.5});
+ stats.forEach(function(el){sio.observe(el);});
+}else{stats.forEach(runCount);}
+
+/* Active nav + header state */
+var header=document.querySelector('header');
+var navLinks={};
+document.querySelectorAll('.nav nav a').forEach(function(a){navLinks[a.getAttribute('href').slice(1)]=a;});
+if('IntersectionObserver' in window){
+ var nio=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){
+   document.querySelectorAll('.nav nav a.active').forEach(function(a){a.classList.remove('active');});
+   var a=navLinks[e.target.id];if(a)a.classList.add('active');
+  }
+ });},{rootMargin:'-38% 0px -55% 0px'});
+ document.querySelectorAll('section[id]').forEach(function(s){nio.observe(s);});
+}
+
+/* Parallax engine: smoothed scroll (lerp) = buttery feel, no scroll-jacking */
+var orbs=document.querySelectorAll('.orb');
+var secNums=Array.prototype.slice.call(document.querySelectorAll('.sec-num'));
+var visibleImgs=new Set();
+if(!reduced&&'IntersectionObserver' in window&&innerWidth>720){
+ var iio=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting)visibleImgs.add(e.target);else visibleImgs.delete(e.target);
+ });},{rootMargin:'12% 0px'});
+ document.querySelectorAll('.card img').forEach(function(img){iio.observe(img);});
+}
+var smoothY=scrollY,targetY=scrollY,running=false;
+function frame(){
+ targetY=scrollY;
+ smoothY+=(targetY-smoothY)*(reduced?1:.085);
+ if(Math.abs(targetY-smoothY)<.08)smoothY=targetY;
+ var vh=innerHeight,doc=document.documentElement;
+ var max=doc.scrollHeight-vh;
+ prog.style.transform='scaleX('+(max>0?Math.min(1,targetY/max):0)+')';
+ if(header)header.classList.toggle('scrolled',targetY>24);
+ topBtn.classList.toggle('show',targetY>900);
+ if(!reduced){
+  var mult=innerWidth<=720?.45:(innerWidth<=1020?.7:1);
+  /* background orbs drift at three depths */
+  if(orbs[0])orbs[0].style.transform='translate3d(0,'+(-smoothY*.10*mult)+'px,0)';
+  if(orbs[1])orbs[1].style.transform='translate3d(0,'+(-smoothY*.055*mult)+'px,0)';
+  if(orbs[2])orbs[2].style.transform='translate3d(0,'+(-smoothY*.16*mult)+'px,0)';
+  /* section numbers float */
+  secNums.forEach(function(n){
+   var r=n.getBoundingClientRect();
+   if(r.bottom<-40||r.top>vh+40)return;
+   var off=(r.top+r.height/2-vh/2)/vh;
+   n.style.transform='translate3d(0,'+(off*-16*mult)+'px,0)';
+  });
+  /* inner image parallax, visible cards only */
+  visibleImgs.forEach(function(img){
+   var r=img.getBoundingClientRect();
+   var off=(r.top+r.height/2-vh/2)/vh;
+   var py=Math.max(-11,Math.min(11,off*-11));
+   img.style.setProperty('--py',py.toFixed(1)+'px');
+  });
+ }
+ if(Math.abs(targetY-smoothY)>=.08){requestAnimationFrame(frame);}
+ else{running=false;}
+}
+function kick(){if(!running){running=true;requestAnimationFrame(frame);}}
+addEventListener('scroll',kick,{passive:true});
+addEventListener('resize',kick);
+kick();
+
+/* Subtle tilt on featured media (desktop pointer only) */
+var featMedia=document.querySelector('.feat-media');
+if(featMedia&&fine&&!reduced){
+ var shell=document.querySelector('.feat-shell');
+ shell.addEventListener('mousemove',function(e){
+  var r=featMedia.getBoundingClientRect();
+  var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  featMedia.style.transform='perspective(900px) rotateY('+(x*5)+'deg) rotateX('+(-y*5)+'deg)';
+ });
+ shell.addEventListener('mouseleave',function(){featMedia.style.transform='';});
+ featMedia.style.transition='transform .45s cubic-bezier(.16,1,.3,1)';
+}
 })();
 </script>
-<script>
-(function(){var glow=document.querySelector('.cursor-glow');
-var tx=innerWidth/2,ty=innerHeight*.3,x=tx,y=ty;
-addEventListener('mousemove',function(e){tx=e.clientX;ty=e.clientY;});
-(function loop(){x+=(tx-x)*.08;y+=(ty-y)*.08;glow.style.left=x+'px';glow.style.top=y+'px';requestAnimationFrame(loop);})();
-})();
-</script>
-</body>
-</html>
+</body></html>
