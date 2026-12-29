@@ -285,6 +285,40 @@ section.work-section .wrap,section.about .wrap{position:relative;z-index:1}
  .feat-media{aspect-ratio:1/1}
  #cafe .card:not(.wide) img,#flyers .card:not(.wide) img,#opening .card img,#logo .card img{aspect-ratio:1/1}
 }
+
+/* ===== v6: hover reveals FULL poster, click opens full lightbox ===== */
+/* Default: neat cover fill (no black bars). Hover/focus: whole poster
+   visible (contain) over a darkened copy of itself filling the frame,
+   so no black space and no cropped edges/text. */
+.card::before{content:"\2922  Full poster";position:absolute;top:14px;right:14px;z-index:3;pointer-events:none;
+ background:rgba(7,7,8,.78);border:1px solid var(--line);color:var(--gold2);
+ font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+ padding:7px 12px;border-radius:999px;opacity:0;transform:translateY(-6px);
+ transition:opacity .35s ease,transform .35s var(--ease);backdrop-filter:blur(8px)}
+.card:hover::before,.card:focus-within::before{opacity:1;transform:none}
+.card img{background-size:cover;background-position:center;background-repeat:no-repeat;
+ transition:transform .5s var(--ease),filter .5s ease}
+@media(hover:hover) and (pointer:fine){
+ .card:hover img,.card:focus-within img{object-fit:contain;transform:scale(.99);filter:saturate(1.03)}
+ .feat-media:hover #featMedia img{object-fit:contain}
+ .mini button:hover img,.mini button:focus-visible img{object-fit:contain}
+}
+#featMedia img{cursor:zoom-in;background-size:cover;background-position:center;background-repeat:no-repeat}
+.mini img{background-size:cover;background-position:center;background-repeat:no-repeat;transition:transform .4s var(--ease)}
+/* Lightbox: poster always whole, never cropped */
+.lightbox{background:radial-gradient(900px 600px at 50% 42%,rgba(232,179,75,.10),transparent 65%),rgba(3,3,4,.96)}
+.lightbox figure{display:flex;flex-direction:column;align-items:center;max-width:96vw;max-height:94vh}
+.lightbox img{width:auto;height:auto;max-width:96vw;max-height:calc(94vh - 44px);object-fit:contain;
+ box-shadow:0 30px 90px rgba(0,0,0,.65);border:1px solid var(--line2)}
+.lightbox figcaption{margin-top:14px;color:var(--text);font-weight:600}
+.lightbox .close{z-index:2}
+@media(hover:none){
+ .card::before{content:"\2922  Tap for full poster";opacity:.88;transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .card::before{transition:none}
+ .card:hover img,.card:focus-within img{transform:none}
+}
 </style></head><body>
 <a class="skip" href="#featured">Skip to featured work</a><div class="cursor-glow" aria-hidden="true"></div>
 <header><div class="wrap nav"><div class="logo">TEJ <b>KUMAR</b></div>
@@ -373,7 +407,7 @@ function renderFeatured(){
  var f=featured[fi],grid=document.getElementById('featGrid');
  grid.classList.remove('fade');void grid.offsetWidth;grid.classList.add('fade');
  document.getElementById('featBadge').textContent='FEATURED / '+String(fi+1).padStart(2,'0');
- document.getElementById('featMedia').innerHTML=f.video?'<video src="'+f.video+'" poster="'+f.poster+'" controls loop playsinline preload="metadata"></video>':'<img src="'+f.img+'" alt="'+f.title+'">';
+ document.getElementById('featMedia').innerHTML=f.video?'<video src="'+f.video+'" poster="'+f.poster+'" controls loop playsinline preload="metadata"></video>':'<img src="'+f.img+'" alt="'+f.title+'" title="Click to view full poster" style="background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('+f.img+')">';
  document.getElementById('featKicker').textContent=f.kicker;
  document.getElementById('featTitle').textContent=f.title;
  document.getElementById('featDesc').textContent=f.desc;
@@ -384,7 +418,7 @@ function renderFeatured(){
  document.getElementById('featProgress').style.width=((fi+1)/featured.length*100)+'%';
  var mini='';
  for(var k=1;k<=2;k++){var n=featured[(fi+k)%featured.length],idx=(fi+k)%featured.length;
-  mini+='<button type="button" aria-label="Show featured project: '+n.title+'" data-i="'+idx+'"><img src="'+(n.img||n.poster)+'" alt="'+n.title+'"><div><small>'+n.kicker.split('/')[0]+'</small><strong>'+n.title+'</strong></div></button>';}
+  mini+='<button type="button" aria-label="Show featured project: '+n.title+'" data-i="'+idx+'"><img src="'+(n.img||n.poster)+'" alt="'+n.title+'" style="background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('+(n.img||n.poster)+')"><div><small>'+n.kicker.split('/')[0]+'</small><strong>'+n.title+'</strong></div></button>';}
  document.getElementById('featMini').innerHTML=mini;
  document.querySelectorAll('#featMini button').forEach(function(b){b.onclick=function(){fi=+b.dataset.i;renderFeatured();restart();}});
 }
@@ -412,9 +446,12 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 
 var lb=document.getElementById('lightbox'),limg=lb.querySelector('img'),lbCap=document.getElementById('lbCap'),lastFocus=null;
 function closeLb(){lb.classList.remove('open');limg.removeAttribute('src');if(lastFocus)lastFocus.focus();}
-document.querySelectorAll('.card img').forEach(function(el){el.setAttribute('tabindex','0');el.setAttribute('role','button');el.setAttribute('aria-label','View full size: '+el.alt);
- function open(){lastFocus=el;limg.src=el.src;limg.alt=el.alt;lbCap.textContent=el.alt;lb.classList.add('open');lb.querySelector('.close').focus();}
- el.addEventListener('click',open);el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});
+function openLb(el){lastFocus=el;limg.src=el.src;limg.alt=el.alt;lbCap.textContent=el.alt;lb.classList.add('open');lb.querySelector('.close').focus();}
+document.getElementById('featMedia').addEventListener('click',function(e){if(e.target.tagName==='IMG')openLb(e.target);});
+document.querySelectorAll('.card img').forEach(function(el){
+ if(!el.classList.contains('fill-soft'))el.style.backgroundImage='linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url("'+el.src+'")';
+ el.setAttribute('tabindex','0');el.setAttribute('role','button');el.setAttribute('aria-label','View full poster: '+el.alt);el.title='Hover: full poster - Click: enlarge';
+ el.addEventListener('click',function(){openLb(el);});el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(el);}});});
 lb.addEventListener('click',function(e){if(e.target===lb||e.target.closest('.close'))closeLb();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))closeLb();});
 
