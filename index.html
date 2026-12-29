@@ -319,6 +319,22 @@ section.work-section .wrap,section.about .wrap{position:relative;z-index:1}
  .card::before{transition:none}
  .card:hover img,.card:focus-within img{transform:none}
 }
+
+/* ===== v7: STRONGLY blurred backdrop behind full poster =====
+   Backdrop is a separate layer (background-image on the <img> itself
+   cannot be blurred without blurring the poster too). */
+.media-frame{position:relative;display:block;overflow:hidden;flex:0 0 auto;background:#111}
+.media-backdrop{position:absolute;inset:-48px;z-index:0;background-size:cover;background-position:center;background-repeat:no-repeat;
+ filter:blur(40px) saturate(1.35) brightness(.62);transform:scale(1.2);
+ opacity:0;transition:opacity .35s ease;pointer-events:none}
+.media-frame.has-soft .media-backdrop{opacity:1}
+.card:hover .media-backdrop,.card:focus-within .media-backdrop{opacity:1}
+.feat-media:hover .media-backdrop{opacity:1}
+.mini button:hover .media-backdrop,.mini button:focus-visible .media-backdrop{opacity:1}
+.media-frame>img,#featMedia>img{position:relative;z-index:1;background-image:none!important;background-color:transparent!important}
+#featMedia>img{position:absolute}
+.mini-frame{width:100%}
+@media(prefers-reduced-motion:reduce){.media-backdrop{transition:none}}
 </style></head><body>
 <a class="skip" href="#featured">Skip to featured work</a><div class="cursor-glow" aria-hidden="true"></div>
 <header><div class="wrap nav"><div class="logo">TEJ <b>KUMAR</b></div>
@@ -407,7 +423,7 @@ function renderFeatured(){
  var f=featured[fi],grid=document.getElementById('featGrid');
  grid.classList.remove('fade');void grid.offsetWidth;grid.classList.add('fade');
  document.getElementById('featBadge').textContent='FEATURED / '+String(fi+1).padStart(2,'0');
- document.getElementById('featMedia').innerHTML=f.video?'<video src="'+f.video+'" poster="'+f.poster+'" controls loop playsinline preload="metadata"></video>':'<img src="'+f.img+'" alt="'+f.title+'" title="Click to view full poster" style="background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('+f.img+')">';
+ document.getElementById('featMedia').innerHTML=f.video?'<video src="'+f.video+'" poster="'+f.poster+'" controls loop playsinline preload="metadata"></video>':'<div class="media-backdrop" aria-hidden="true" style="background-image:url('+f.img+')"></div><img src="'+f.img+'" alt="'+f.title+'" title="Click to view full poster">';
  document.getElementById('featKicker').textContent=f.kicker;
  document.getElementById('featTitle').textContent=f.title;
  document.getElementById('featDesc').textContent=f.desc;
@@ -418,7 +434,7 @@ function renderFeatured(){
  document.getElementById('featProgress').style.width=((fi+1)/featured.length*100)+'%';
  var mini='';
  for(var k=1;k<=2;k++){var n=featured[(fi+k)%featured.length],idx=(fi+k)%featured.length;
-  mini+='<button type="button" aria-label="Show featured project: '+n.title+'" data-i="'+idx+'"><img src="'+(n.img||n.poster)+'" alt="'+n.title+'" style="background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('+(n.img||n.poster)+')"><div><small>'+n.kicker.split('/')[0]+'</small><strong>'+n.title+'</strong></div></button>';}
+  mini+='<button type="button" aria-label="Show featured project: '+n.title+'" data-i="'+idx+'"><span class="media-frame mini-frame"><span class="media-backdrop" aria-hidden="true" style="background-image:url('+(n.img||n.poster)+')"></span><img src="'+(n.img||n.poster)+'" alt="'+n.title+'"></span><div><small>'+n.kicker.split('/')[0]+'</small><strong>'+n.title+'</strong></div></button>';}
  document.getElementById('featMini').innerHTML=mini;
  document.querySelectorAll('#featMini button').forEach(function(b){b.onclick=function(){fi=+b.dataset.i;renderFeatured();restart();}});
 }
@@ -449,7 +465,15 @@ function closeLb(){lb.classList.remove('open');limg.removeAttribute('src');if(la
 function openLb(el){lastFocus=el;limg.src=el.src;limg.alt=el.alt;lbCap.textContent=el.alt;lb.classList.add('open');lb.querySelector('.close').focus();}
 document.getElementById('featMedia').addEventListener('click',function(e){if(e.target.tagName==='IMG')openLb(e.target);});
 document.querySelectorAll('.card img').forEach(function(el){
- if(!el.classList.contains('fill-soft'))el.style.backgroundImage='linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url("'+el.src+'")';
+ /* Wrap in a frame with a separate, strongly blurred backdrop copy */
+ var frame=document.createElement('span');
+ frame.className='media-frame'+(el.classList.contains('fill-soft')?' has-soft':'');
+ var bd=document.createElement('span');
+ bd.className='media-backdrop';bd.setAttribute('aria-hidden','true');
+ bd.style.backgroundImage='url("'+el.src+'")';
+ el.parentNode.insertBefore(frame,el);
+ frame.appendChild(bd);frame.appendChild(el);
+ el.style.backgroundImage='none';
  el.setAttribute('tabindex','0');el.setAttribute('role','button');el.setAttribute('aria-label','View full poster: '+el.alt);el.title='Hover: full poster - Click: enlarge';
  el.addEventListener('click',function(){openLb(el);});el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(el);}});});
 lb.addEventListener('click',function(e){if(e.target===lb||e.target.closest('.close'))closeLb();});
